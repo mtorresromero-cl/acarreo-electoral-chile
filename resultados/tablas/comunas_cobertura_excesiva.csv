@@ -1,0 +1,85 @@
+nombre_comuna,region,año,tipo_eleccion,padron,poblacion_18mas,cobertura,quintil_tamaño
+Ollagüe,De Antofagasta,2016,municipal,2202,222,991.8918918918919,Q1
+Ollagüe,De Antofagasta,2017,presidencial,2027,221,917.1945701357465,Q1
+Ollagüe,De Antofagasta,2012,municipal,1724,224,769.6428571428571,Q1
+Ollagüe,De Antofagasta,2021,municipal,1694,225,752.8888888888889,Q1
+Ollagüe,De Antofagasta,2021,presidencial,1663,225,739.1111111111111,Q1
+Ollagüe,De Antofagasta,2013,presidencial,1598,226,707.0796460176991,Q1
+Ollagüe,De Antofagasta,2024,municipal,1420,217,654.3778801843317,Q1
+Ollagüe,De Antofagasta,2025,presidencial,1199,214,560.2803738317757,Q1
+Huara,De Tarapacá,2012,municipal,9866,1818,542.6842684268427,Q2
+Camarones,De Arica y Parinacota,2012,municipal,4839,923,524.2686890574214,Q1
+Laguna Blanca,De Magallanes y de la Antártica Chilena,2012,municipal,1204,236,510.1694915254237,Q1
+Huara,De Tarapacá,2013,presidencial,9135,1857,491.9224555735057,Q2
+General Lagos,De Arica y Parinacota,2012,municipal,3001,625,480.15999999999997,Q1
+Huara,De Tarapacá,2016,municipal,9294,1967,472.4961870869344,Q2
+Laguna Blanca,De Magallanes y de la Antártica Chilena,2016,municipal,1014,217,467.28110599078343,Q1
+Camarones,De Arica y Parinacota,2016,municipal,4551,977,465.8137154554759,Q1
+Antártica,De Magallanes y de la Antártica Chilena,2012,municipal,367,81,453.0864197530864,Q1
+Río Verde,De Magallanes y de la Antártica Chilena,2021,municipal,883,195,452.8205128205128,Q1
+Timaukel,De Magallanes y de la Antártica Chilena,2016,municipal,1124,249,451.40562248995985,Q1
+Huara,De Tarapacá,2017,presidencial,9046,2014,449.1559086395234,Q2
+Río Verde,De Magallanes y de la Antártica Chilena,2016,municipal,898,201,446.76616915422886,Q1
+Río Verde,De Magallanes y de la Antártica Chilena,2012,municipal,966,219,441.0958904109589,Q1
+Laguna Blanca,De Magallanes y de la Antártica Chilena,2017,presidencial,944,215,439.0697674418605,Q1
+Laguna Blanca,De Magallanes y de la Antártica Chilena,2013,presidencial,995,231,430.73593073593076,Q1
+Antártica,De Magallanes y de la Antártica Chilena,2013,presidencial,357,84,425.0,Q1
+Río Verde,De Magallanes y de la Antártica Chilena,2013,presidencial,888,212,418.86792452830196,Q1
+Río Verde,De Magallanes y de la Antártica Chilena,2017,presidencial,825,199,414.57286432160805,Q1
+Laguna Blanca,De Magallanes y de la Antártica Chilena,2021,municipal,856,207,413.52657004830917,Q1
+Huara,De Tarapacá,2021,municipal,9373,2270,412.9074889867842,Q2
+Camarones,De Arica y Parinacota,2017,presidencial,4023,991,405.9535822401615,Q1
+General Lagos,De Arica y Parinacota,2016,municipal,2600,643,404.3545878693624,Q1
+Laguna Blanca,De Magallanes y de la Antártica Chilena,2024,municipal,819,205,399.5121951219512,Q1
+Timaukel,De Magallanes y de la Antártica Chilena,2017,presidencial,974,244,399.1803278688525,Q1
+Huara,De Tarapacá,2021,presidencial,9045,2270,398.4581497797357,Q2
+Laguna Blanca,De Magallanes y de la Antártica Chilena,2021,presidencial,822,207,397.1014492753623,Q1
+Camarones,De Arica y Parinacota,2013,presidencial,3708,934,397.0021413276231,Q1
+General Lagos,De Arica y Parinacota,2013,presidencial,2472,629,393.0047694753577,Q1
+Timaukel,De Magallanes y de la Antártica Chilena,2012,municipal,1024,263,389.35361216730035,Q1
+Río Verde,De Magallanes y de la Antártica Chilena,2021,presidencial,750,195,384.61538461538464,Q1
+Putre,De Arica y Parinacota,2012,municipal,7028,1844,381.12798264642083,Q1
+Timaukel,De Magallanes y de la Antártica Chilena,2024,municipal,902,240,375.8333333333333,Q1
+Río Verde,De Magallanes y de la Antártica Chilena,2024,municipal,718,192,373.95833333333337,Q1
+General Lagos,De Arica y Parinacota,2017,presidencial,2421,650,372.46153846153845,Q1
+Sierra Gorda,De Antofagasta,2016,municipal,4069,1159,351.07851596203625,Q1
+Laguna Blanca,De Magallanes y de la Antártica Chilena,2025,presidencial,709,206,344.1747572815534,Q1
+Río Verde,De Magallanes y de la Antártica Chilena,2025,presidencial,650,191,340.31413612565444,Q1
+Camiña,De Tarapacá,2012,municipal,2963,875,338.62857142857143,Q1
+Camarones,De Arica y Parinacota,2021,municipal,3392,1025,330.9268292682927,Q1
+Putre,De Arica y Parinacota,2016,municipal,6369,1935,329.14728682170545,Q1
+Timaukel,De Magallanes y de la Antártica Chilena,2021,municipal,798,243,328.39506172839504,Q1
+Colchane,De Tarapacá,2016,municipal,3765,1148,327.9616724738676,Q1
+Putre,De Arica y Parinacota,2013,presidencial,6102,1863,327.53623188405794,Q1
+Antártica,De Magallanes y de la Antártica Chilena,2016,municipal,314,97,323.7113402061856,Q1
+Camiña,De Tarapacá,2016,municipal,2978,934,318.8436830835118,Q1
+Putre,De Arica y Parinacota,2017,presidencial,6246,1972,316.7342799188641,Q1
+Antártica,De Magallanes y de la Antártica Chilena,2017,presidencial,327,104,314.4230769230769,Q1
+Camarones,De Arica y Parinacota,2021,presidencial,3196,1025,311.8048780487805,Q1
+Timaukel,De Magallanes y de la Antártica Chilena,2013,presidencial,805,259,310.8108108108108,Q1
+Camiña,De Tarapacá,2013,presidencial,2754,888,310.13513513513516,Q1
+Timaukel,De Magallanes y de la Antártica Chilena,2025,presidencial,732,239,306.2761506276151,Q1
+Sierra Gorda,De Antofagasta,2017,presidencial,3588,1182,303.5532994923858,Q1
+Timaukel,De Magallanes y de la Antártica Chilena,2021,presidencial,734,243,302.0576131687243,Q1
+General Lagos,De Arica y Parinacota,2021,municipal,2006,673,298.06835066864784,Q1
+Camiña,De Tarapacá,2017,presidencial,2820,953,295.9076600209864,Q1
+Sierra Gorda,De Antofagasta,2012,municipal,3172,1077,294.52181987000927,Q1
+Putre,De Arica y Parinacota,2021,municipal,6059,2080,291.29807692307696,Q1
+Colchane,De Tarapacá,2017,presidencial,3379,1166,289.7941680960549,Q1
+General Lagos,De Arica y Parinacota,2021,presidencial,1948,673,289.45022288261515,Q1
+Camiña,De Tarapacá,2024,municipal,2979,1050,283.7142857142857,Q1
+Putre,De Arica y Parinacota,2021,presidencial,5748,2080,276.34615384615387,Q1
+Colchane,De Tarapacá,2021,municipal,3463,1259,275.05957108816517,Q1
+Camiña,De Tarapacá,2021,municipal,2802,1046,267.8776290630975,Q1
+Primavera,De Magallanes y de la Antártica Chilena,2016,municipal,1526,576,264.93055555555554,Q1
+Camarones,De Arica y Parinacota,2024,municipal,2746,1040,264.03846153846155,Q1
+Colchane,De Tarapacá,2012,municipal,2841,1091,260.4032997250229,Q1
+Sierra Gorda,De Antofagasta,2013,presidencial,2832,1096,258.39416058394164,Q1
+Colchane,De Tarapacá,2021,presidencial,3217,1259,255.5202541699762,Q1
+Camiña,De Tarapacá,2021,presidencial,2639,1046,252.29445506692159,Q1
+Sierra Gorda,De Antofagasta,2021,municipal,3364,1356,248.08259587020646,Q1
+Primavera,De Magallanes y de la Antártica Chilena,2012,municipal,1473,596,247.14765100671138,Q1
+Primavera,De Magallanes y de la Antártica Chilena,2017,presidencial,1416,574,246.6898954703833,Q1
+Colchane,De Tarapacá,2013,presidencial,2601,1103,235.8114233907525,Q1
+Primavera,De Magallanes y de la Antártica Chilena,2021,municipal,1341,571,234.85113835376535,Q1
+Putre,De Arica y Parinacota,2024,municipal,4831,2120,227.87735849056605,Q1

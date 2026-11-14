@@ -1,0 +1,347 @@
+codigo_comuna,nombre_comuna,region,estrato,score_acarreo,categoria_sospecha,score_vegetativo,p_val_veg,categoria_veg,amplitud_ciclo_promedio
+1405,Pica,De Tarapacá,E1,1.0,Patrón confirmado,0.8571,0.0625,Probable (veg.),6.67
+4104,La Higuera,De Coquimbo,E1,1.0,Patrón confirmado,1.0,0.0078,Confirmado (veg.),4.75
+7107,Pencahue,Del Maule,E2,1.0,Patrón confirmado,0.7143,0.2266,Sospecha moderada (veg.),2.67
+7202,Chanco,Del Maule,E2,1.0,Amplitud insuficiente,0.8571,0.0625,Probable (veg.),1.3
+8308,Quilaco,Del Biobío,E1,1.0,Patrón confirmado,0.8571,0.0625,Probable (veg.),2.03
+10103,Cochamó,De los Lagos,E1,1.0,Patrón confirmado,1.0,0.0078,Confirmado (veg.),2.5
+11102,Lago Verde,De Aysén del General Carlos Ibáñez del Campo,E1,1.0,Patrón confirmado,1.0,0.0078,Confirmado (veg.),9.84
+11302,O'Higgins,De Aysén del General Carlos Ibáñez del Campo,E1,1.0,Patrón confirmado,1.0,0.0078,Confirmado (veg.),8.56
+11303,Tortel,De Aysén del General Carlos Ibáñez del Campo,E1,1.0,Patrón confirmado,1.0,0.0078,Confirmado (veg.),10.29
+16205,Portezuelo,De Ñuble,E1,1.0,Patrón confirmado,0.8571,0.0625,Probable (veg.),2.78
+1402,Camiña,De Tarapacá,E1,0.8571,Sospecha moderada,0.8571,0.0625,Probable (veg.),8.51
+1403,Colchane,De Tarapacá,E1,0.8571,Patrón con disrupción,0.7143,0.2266,Sospecha moderada (veg.),16.25
+1404,Huara,De Tarapacá,E2,0.8571,Patrón con disrupción,0.5714,0.5,Sin patrón,11.97
+3302,Alto del Carmen,De Atacama,E1,0.8571,Patrón con disrupción,0.7143,0.2266,Sospecha moderada (veg.),3.17
+4103,Andacollo,De Coquimbo,E3,0.8571,Patrón probable,0.5714,0.5,Sin patrón,0.59
+5404,Petorca,De Valparaíso,E2,0.8571,Patrón probable,0.5714,0.5,Sin patrón,1.02
+6202,La Estrella,Del Libertador General Bernardo O'Higgins,E1,0.8571,Sospecha moderada,0.8571,0.0625,Probable (veg.),5.73
+6206,Paredones,Del Libertador General Bernardo O'Higgins,E2,0.8571,Patrón probable,1.0,0.0078,Confirmado (veg.),3.55
+6309,Pumanque,Del Libertador General Bernardo O'Higgins,E1,0.8571,Patrón probable,0.8571,0.0625,Probable (veg.),4.95
+7303,Licantén,Del Maule,E2,0.8571,Patrón probable,0.7143,0.2266,Sospecha moderada (veg.),1.45
+7309,Vichuquén,Del Maule,E1,0.8571,Patrón con disrupción,0.8571,0.0625,Probable (veg.),4.65
+8302,Antuco,Del Biobío,E1,0.8571,Patrón probable,0.5714,0.5,Sin patrón,2.16
+9113,Perquenco,De la Araucanía,E2,0.8571,Patrón probable,0.8571,0.0625,Probable (veg.),1.97
+9209,Renaico,De la Araucanía,E2,0.8571,Patrón probable,0.5714,0.5,Sin patrón,2.25
+10104,Fresia,De los Lagos,E3,0.8571,Patrón probable,0.5714,0.5,Sin patrón,1.22
+10207,Queilén,De los Lagos,E1,0.8571,Patrón con disrupción,0.8571,0.0625,Probable (veg.),2.86
+10209,Quemchi,De los Lagos,E2,0.8571,Patrón probable,0.8571,0.0625,Probable (veg.),1.63
+10307,San Pablo,De los Lagos,E2,0.8571,Patrón probable,0.8571,0.0625,Probable (veg.),1.57
+11203,Guaitecas,De Aysén del General Carlos Ibáñez del Campo,E1,0.8571,Patrón con disrupción,0.8571,0.0625,Probable (veg.),6.17
+12103,Río Verde,De Magallanes y de la Antártica Chilena,E1,0.8571,Patrón con disrupción,0.8571,0.0625,Probable (veg.),7.59
+12302,Primavera,De Magallanes y de la Antártica Chilena,E1,0.8571,Sospecha moderada,0.8571,0.0625,Probable (veg.),9.95
+12303,Timaukel,De Magallanes y de la Antártica Chilena,E1,0.8571,Sospecha moderada,0.8571,0.0625,Probable (veg.),20.31
+14102,Corral,De los Ríos,E1,0.8571,Patrón probable,1.0,0.0078,Confirmado (veg.),1.68
+16104,El Carmen,De Ñuble,E3,0.8571,Patrón probable,0.8571,0.0625,Probable (veg.),1.14
+16202,Cobquecura,De Ñuble,E1,0.8571,Patrón probable,0.8571,0.0625,Probable (veg.),3.31
+16204,Ninhue,De Ñuble,E1,0.8571,Patrón con disrupción,0.8571,0.0625,Probable (veg.),3.67
+16207,Trehuaco,De Ñuble,E1,0.8571,Patrón con disrupción,0.8571,0.0625,Probable (veg.),4.2
+1401,Pozo Almonte,De Tarapacá,E3,0.7143,Sospecha moderada,0.4286,0.7734,Sin patrón,3.28
+2103,Sierra Gorda,De Antofagasta,E1,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),20.12
+2202,Ollagüe,De Antofagasta,E1,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),14.5
+3103,Tierra Amarilla,De Atacama,E3,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),3.16
+3201,Chañaral,De Atacama,E3,0.7143,Sospecha moderada,0.4286,0.7734,Sin patrón,1.4
+4105,Paihuano,De Coquimbo,E1,0.7143,Sospecha moderada,0.8571,0.0625,Probable (veg.),3.19
+4305,Río Hurtado,De Coquimbo,E1,0.7143,Sospecha moderada,0.5714,0.5,Sin patrón,1.76
+5104,Juan Fernández,De Valparaíso,E1,0.7143,Sospecha moderada,0.8571,0.0625,Probable (veg.),5.46
+5704,Panquehue,De Valparaíso,E1,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),2.6
+6205,Navidad,Del Libertador General Bernardo O'Higgins,E1,0.7143,Sospecha moderada,0.5714,0.5,Sin patrón,7.15
+6304,Lolol,Del Libertador General Bernardo O'Higgins,E2,0.7143,Sospecha moderada,0.5714,0.5,Sin patrón,1.97
+6308,Placilla,Del Libertador General Bernardo O'Higgins,E2,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),2.65
+7104,Empedrado,Del Maule,E1,0.7143,Sospecha moderada,0.8571,0.0625,Probable (veg.),2.76
+7106,Pelarco,Del Maule,E2,0.7143,Sospecha moderada,0.5714,0.5,Sin patrón,3.87
+7203,Pelluhue,Del Maule,E2,0.7143,Sospecha moderada,0.8571,0.0625,Probable (veg.),4.91
+8309,Quilleco,Del Biobío,E2,0.7143,Sospecha moderada,0.5714,0.5,Sin patrón,1.37
+8310,San Rosendo,Del Biobío,E1,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),2.55
+8314,Alto Biobío,Del Biobío,E1,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),2.82
+9102,Carahue,De la Araucanía,E4,0.7143,Sospecha moderada,0.5714,0.5,Sin patrón,1.03
+9104,Curarrehue,De la Araucanía,E2,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),2.58
+9106,Galvarino,De la Araucanía,E3,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),1.14
+9110,Melipeuco,De la Araucanía,E2,0.7143,Sospecha moderada,0.8571,0.0625,Probable (veg.),2.6
+9116,Saavedra,De la Araucanía,E3,0.7143,Sospecha moderada,0.5714,0.5,Sin patrón,0.95
+9117,Teodoro Schmidt,De la Araucanía,E3,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),1.32
+9118,Toltén,De la Araucanía,E2,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),0.94
+9121,Cholchol,De la Araucanía,E2,0.7143,Sospecha moderada,0.8571,0.0625,Probable (veg.),4.65
+9204,Ercilla,De la Araucanía,E2,0.7143,Sospecha moderada,0.8571,0.0625,Probable (veg.),1.3
+9206,Los Sauces,De la Araucanía,E2,0.7143,Sospecha moderada,0.8571,0.0625,Probable (veg.),1.6
+9207,Lumaco,De la Araucanía,E2,0.7143,Sospecha moderada,0.5714,0.5,Sin patrón,1.57
+10108,Maullín,De los Lagos,E3,0.7143,Sospecha moderada,0.8571,0.0625,Probable (veg.),1.0
+10204,Curaco de Vélez,De los Lagos,E1,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),2.43
+10206,Puqueldón,De los Lagos,E1,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),1.54
+10210,Quinchao,De los Lagos,E2,0.7143,Sospecha moderada,0.8571,0.0625,Probable (veg.),1.92
+10302,Puerto Octay,De los Lagos,E2,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),1.37
+10306,San Juan de la Costa,De los Lagos,E2,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),2.05
+10401,Chaitén,De los Lagos,E1,0.7143,Sospecha moderada,0.5714,0.5,Sin patrón,2.15
+10403,Hualaihué,De los Lagos,E2,0.7143,Sospecha moderada,0.5714,0.5,Sin patrón,2.88
+10404,Palena,De los Lagos,E1,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),2.17
+11402,Río Ibáñez,De Aysén del General Carlos Ibáñez del Campo,E1,0.7143,Sospecha moderada,0.5714,0.5,Sin patrón,3.35
+12102,Laguna Blanca,De Magallanes y de la Antártica Chilena,E1,0.7143,Sospecha moderada,0.8571,0.0625,Probable (veg.),7.61
+12201,Cabo de Hornos,De Magallanes y de la Antártica Chilena,E1,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),5.15
+12402,Torres del Paine,De Magallanes y de la Antártica Chilena,E1,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),10.44
+13104,Conchalí,Metropolitana de Santiago,E6,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),1.57
+13106,Estación Central,Metropolitana de Santiago,E6,0.7143,Sospecha moderada,0.4286,0.7734,Sin patrón,1.24
+13113,La Reina,Metropolitana de Santiago,E6,0.7143,Sospecha moderada,0.4286,0.7734,Sin patrón,1.21
+13116,Lo Espejo,Metropolitana de Santiago,E6,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),2.07
+13118,Macul,Metropolitana de Santiago,E6,0.7143,Sospecha moderada,0.4286,0.7734,Sin patrón,0.99
+13121,Pedro Aguirre Cerda,Metropolitana de Santiago,E6,0.7143,Sospecha moderada,0.5714,0.5,Sin patrón,1.62
+13127,Recoleta,Metropolitana de Santiago,E6,0.7143,Sospecha moderada,0.5714,0.5,Sin patrón,2.93
+13502,Alhué,Metropolitana de Santiago,E2,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),4.37
+14105,Máfil,De los Ríos,E2,0.7143,Sospecha moderada,0.5714,0.5,Sin patrón,2.35
+14201,La Unión,De los Ríos,E5,0.7143,Sospecha moderada,0.2857,0.9375,Sin patrón,0.78
+15102,Camarones,De Arica y Parinacota,E1,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),16.87
+15201,Putre,De Arica y Parinacota,E2,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),9.79
+15202,General Lagos,De Arica y Parinacota,E1,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),11.96
+16105,Pemuco,De Ñuble,E2,0.7143,Sospecha moderada,0.8571,0.0625,Probable (veg.),1.92
+16206,Ránquil,De Ñuble,E1,0.7143,Sospecha moderada,0.5714,0.5,Sin patrón,1.59
+16304,San Fabián,De Ñuble,E1,0.7143,Sospecha moderada,0.7143,0.2266,Sospecha moderada (veg.),3.4
+2104,Taltal,De Antofagasta,E2,0.5714,Sin patrón,0.5714,0.5,Sin patrón,1.56
+2201,Calama,De Antofagasta,E6,0.5714,Sin patrón,0.4286,0.7734,Sin patrón,2.18
+2301,Tocopilla,De Antofagasta,E4,0.5714,Sin patrón,0.5714,0.5,Sin patrón,1.2
+2302,María Elena,De Antofagasta,E2,0.5714,Sin patrón,0.5714,0.5,Sin patrón,4.89
+3202,Diego de Almagro,De Atacama,E3,0.5714,Sin patrón,0.7143,0.2266,Sospecha moderada (veg.),3.54
+4202,Canela,De Coquimbo,E2,0.5714,Sin patrón,0.5714,0.5,Sin patrón,1.74
+4302,Combarbalá,De Coquimbo,E3,0.5714,Sin patrón,0.5714,0.5,Sin patrón,0.84
+4304,Punitaqui,De Coquimbo,E2,0.5714,Sin patrón,0.4286,0.7734,Sin patrón,2.19
+5101,Valparaíso,De Valparaíso,E6,0.5714,Sin patrón,0.5714,0.5,Sin patrón,0.87
+5301,Los Andes,De Valparaíso,E5,0.5714,Sin patrón,0.4286,0.7734,Sin patrón,1.39
+5403,Papudo,De Valparaíso,E1,0.5714,Sin patrón,0.5714,0.5,Sin patrón,6.3
+5405,Zapallar,De Valparaíso,E2,0.5714,Sin patrón,0.7143,0.2266,Sospecha moderada (veg.),6.35
+5502,Calera,De Valparaíso,E5,0.5714,Sin patrón,0.2857,0.9375,Sin patrón,1.08
+5603,Cartagena,De Valparaíso,E4,0.5714,Sin patrón,0.5714,0.5,Sin patrón,4.62
+5605,El Tabo,De Valparaíso,E2,0.5714,Sin patrón,0.7143,0.2266,Sospecha moderada (veg.),11.0
+5606,Santo Domingo,De Valparaíso,E3,0.5714,Sin patrón,0.7143,0.2266,Sospecha moderada (veg.),4.52
+5702,Catemu,De Valparaíso,E3,0.5714,Sin patrón,0.4286,0.7734,Sin patrón,1.54
+6102,Codegua,Del Libertador General Bernardo O'Higgins,E2,0.5714,Sin patrón,1.0,0.0078,Confirmado (veg.),2.8
+6103,Coinco,Del Libertador General Bernardo O'Higgins,E2,0.5714,Sin patrón,0.7143,0.2266,Sospecha moderada (veg.),2.59
+6111,Olivar,Del Libertador General Bernardo O'Higgins,E3,0.5714,Sin patrón,0.7143,0.2266,Sospecha moderada (veg.),2.59
+6114,Quinta de Tilcoco,Del Libertador General Bernardo O'Higgins,E3,0.5714,Sin patrón,0.7143,0.2266,Sospecha moderada (veg.),1.76
+6203,Litueche,Del Libertador General Bernardo O'Higgins,E1,0.5714,Sin patrón,0.7143,0.2266,Sospecha moderada (veg.),6.32
+6204,Marchigüe,Del Libertador General Bernardo O'Higgins,E2,0.5714,Sin patrón,0.5714,0.5,Sin patrón,3.7
+6302,Chépica,Del Libertador General Bernardo O'Higgins,E3,0.5714,Sin patrón,0.5714,0.5,Sin patrón,1.39
+7103,Curepto,Del Maule,E2,0.5714,Sin patrón,0.5714,0.5,Sin patrón,0.86
+7108,Río Claro,Del Maule,E3,0.5714,Sin patrón,0.7143,0.2266,Sospecha moderada (veg.),3.37
+7110,San Rafael,Del Maule,E2,0.5714,Sin patrón,0.5714,0.5,Sin patrón,4.31
+7407,Villa Alegre,Del Maule,E3,0.5714,Sin patrón,0.7143,0.2266,Sospecha moderada (veg.),2.89
+8101,Concepción,Del Biobío,E6,0.5714,Sin patrón,0.4286,0.7734,Sin patrón,0.55
+8104,Florida,Del Biobío,E2,0.5714,Sin patrón,0.4286,0.7734,Sin patrón,2.01
+8106,Lota,Del Biobío,E5,0.5714,Sin patrón,0.5714,0.5,Sin patrón,1.1
+8107,Penco,Del Biobío,E5,0.5714,Sin patrón,0.5714,0.5,Sin patrón,1.18
+8109,Santa Juana,Del Biobío,E3,0.5714,Sin patrón,0.8571,0.0625,Probable (veg.),2.09
+8112,Hualpén,Del Biobío,E5,0.5714,Sin patrón,0.4286,0.7734,Sin patrón,0.92
+8204,Contulmo,Del Biobío,E1,0.5714,Sin patrón,0.5714,0.5,Sin patrón,1.66
+8207,Tirúa,Del Biobío,E2,0.5714,Sin patrón,0.4286,0.7734,Sin patrón,1.75
+8305,Mulchén,Del Biobío,E4,0.5714,Sin patrón,0.4286,0.7734,Sin patrón,1.0
+8307,Negrete,Del Biobío,E2,0.5714,Sin patrón,0.7143,0.2266,Sospecha moderada (veg.),2.55
+9103,Cunco,De la Araucanía,E4,0.5714,Sin patrón,0.7143,0.2266,Sospecha moderada (veg.),1.34
+9107,Gorbea,De la Araucanía,E4,0.5714,Sin patrón,0.5714,0.5,Sin patrón,0.7
+9201,Angol,De la Araucanía,E5,0.5714,Sin patrón,0.4286,0.7734,Sin patrón,1.14
+9203,Curacautín,De la Araucanía,E4,0.5714,Sin patrón,0.4286,0.7734,Sin patrón,0.74
+9205,Lonquimay,De la Araucanía,E3,0.5714,Sin patrón,0.8571,0.0625,Probable (veg.),1.58
+9210,Traiguén,De la Araucanía,E4,0.5714,Sin patrón,0.4286,0.7734,Sin patrón,1.0
+10303,Purranque,De los Lagos,E4,0.5714,Sin patrón,0.4286,0.7734,Sin patrón,0.73
+10304,Puyehue,De los Lagos,E3,0.5714,Sin patrón,0.7143,0.2266,Sospecha moderada (veg.),2.08
+10305,Río Negro,De los Lagos,E3,0.5714,Sin patrón,0.5714,0.5,Sin patrón,1.08
+11202,Cisnes,De Aysén del General Carlos Ibáñez del Campo,E1,0.5714,Sin patrón,0.5714,0.5,Sin patrón,2.69
+11401,Chile Chico,De Aysén del General Carlos Ibáñez del Campo,E1,0.5714,Sin patrón,0.5714,0.5,Sin patrón,1.31
+12104,San Gregorio,De Magallanes y de la Antártica Chilena,E1,0.5714,Sin patrón,0.5714,0.5,Sin patrón,14.26
+12401,Natales,De Magallanes y de la Antártica Chilena,E4,0.5714,Sin patrón,0.5714,0.5,Sin patrón,2.43
+13101,Santiago,Metropolitana de Santiago,E6,0.5714,Sin patrón,0.4286,0.7734,Sin patrón,5.62
+13103,Cerro Navia,Metropolitana de Santiago,E6,0.5714,Sin patrón,0.4286,0.7734,Sin patrón,1.09
+13109,La Cisterna,Metropolitana de Santiago,E6,0.5714,Sin patrón,0.4286,0.7734,Sin patrón,0.94
+13111,La Granja,Metropolitana de Santiago,E6,0.5714,Sin patrón,0.4286,0.7734,Sin patrón,1.52
+13117,Lo Prado,Metropolitana de Santiago,E6,0.5714,Sin patrón,0.5714,0.5,Sin patrón,1.72
+13126,Quinta Normal,Metropolitana de Santiago,E6,0.5714,Sin patrón,0.2857,0.9375,Sin patrón,1.06
+13129,San Joaquín,Metropolitana de Santiago,E6,0.5714,Sin patrón,0.5714,0.5,Sin patrón,1.05
+13131,San Ramón,Metropolitana de Santiago,E6,0.5714,Sin patrón,0.5714,0.5,Sin patrón,1.71
+13403,Calera de Tango,Metropolitana de Santiago,E4,0.5714,Sin patrón,0.5714,0.5,Sin patrón,3.03
+13505,San Pedro,Metropolitana de Santiago,E2,0.5714,Sin patrón,0.5714,0.5,Sin patrón,3.77
+14202,Futrono,De los Ríos,E3,0.5714,Sin patrón,0.7143,0.2266,Sospecha moderada (veg.),2.47
+14203,Lago Ranco,De los Ríos,E2,0.5714,Sin patrón,0.4286,0.7734,Sin patrón,3.27
+16106,Pinto,De Ñuble,E3,0.5714,Sin patrón,0.5714,0.5,Sin patrón,2.69
+16107,Quillón,De Ñuble,E3,0.5714,Sin patrón,0.5714,0.5,Sin patrón,3.27
+16108,San Ignacio,De Ñuble,E3,0.5714,Sin patrón,0.4286,0.7734,Sin patrón,2.19
+16203,Coelemu,De Ñuble,E3,0.5714,Sin patrón,0.5714,0.5,Sin patrón,1.09
+16302,Coihueco,De Ñuble,E4,0.5714,Sin patrón,0.4286,0.7734,Sin patrón,3.13
+16303,Ñiquén,De Ñuble,E2,0.5714,Sin patrón,0.8571,0.0625,Probable (veg.),2.49
+16305,San Nicolás,De Ñuble,E2,0.5714,Sin patrón,0.5714,0.5,Sin patrón,5.15
+1101,Iquique,De Tarapacá,E6,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,2.22
+1107,Alto Hospicio,De Tarapacá,E5,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,9.28
+2101,Antofagasta,De Antofagasta,E6,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,3.65
+2102,Mejillones,De Antofagasta,E2,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,3.82
+2203,San Pedro de Atacama,De Antofagasta,E1,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,7.5
+3101,Copiapó,De Atacama,E6,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,2.59
+3102,Caldera,De Atacama,E3,0.4286,Sin patrón,0.5714,0.5,Sin patrón,3.97
+3301,Vallenar,De Atacama,E5,0.4286,Sin patrón,0.1429,0.9922,Sin patrón,1.28
+3303,Freirina,De Atacama,E1,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,2.67
+3304,Huasco,De Atacama,E2,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,2.18
+4101,La Serena,De Coquimbo,E6,0.4286,Sin patrón,0.1429,0.9922,Sin patrón,5.03
+4102,Coquimbo,De Coquimbo,E6,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,4.92
+4106,Vicuña,De Coquimbo,E4,0.4286,Sin patrón,0.7143,0.2266,Sospecha moderada (veg.),3.04
+4201,Illapel,De Coquimbo,E5,0.4286,Sin patrón,0.0,1.0,Sin patrón,1.34
+4203,Los Vilos,De Coquimbo,E4,0.4286,Sin patrón,0.5714,0.5,Sin patrón,2.66
+4204,Salamanca,De Coquimbo,E4,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,2.52
+4301,Ovalle,De Coquimbo,E6,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,2.32
+5102,Casablanca,De Valparaíso,E4,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,3.55
+5103,Concón,De Valparaíso,E5,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,6.62
+5105,Puchuncaví,De Valparaíso,E3,0.4286,Sin patrón,0.7143,0.2266,Sospecha moderada (veg.),7.52
+5107,Quintero,De Valparaíso,E4,0.4286,Sin patrón,0.5714,0.5,Sin patrón,4.79
+5109,Viña del Mar,De Valparaíso,E6,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,1.17
+5201,Isla de Pascua,De Valparaíso,E1,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,6.1
+5302,Calle Larga,De Valparaíso,E2,0.4286,Sin patrón,0.5714,0.5,Sin patrón,3.18
+5303,Rinconada,De Valparaíso,E2,0.4286,Sin patrón,0.5714,0.5,Sin patrón,4.34
+5304,San Esteban,De Valparaíso,E3,0.4286,Sin patrón,0.5714,0.5,Sin patrón,3.22
+5401,La Ligua,De Valparaíso,E5,0.4286,Sin patrón,0.1429,0.9922,Sin patrón,2.54
+5402,Cabildo,De Valparaíso,E4,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,0.78
+5501,Quillota,De Valparaíso,E5,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,2.29
+5503,Hijuelas,De Valparaíso,E3,0.4286,Sin patrón,0.5714,0.5,Sin patrón,2.36
+5504,La Cruz,De Valparaíso,E3,0.4286,Sin patrón,0.7143,0.2266,Sospecha moderada (veg.),6.71
+5506,Nogales,De Valparaíso,E4,0.4286,Sin patrón,0.5714,0.5,Sin patrón,1.25
+5601,San Antonio,De Valparaíso,E5,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,1.31
+5602,Algarrobo,De Valparaíso,E3,0.4286,Sin patrón,0.7143,0.2266,Sospecha moderada (veg.),7.63
+5604,El Quisco,De Valparaíso,E3,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,8.49
+5701,San Felipe,De Valparaíso,E5,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,1.68
+5703,Llay-Llay,De Valparaíso,E4,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,1.59
+5705,Putaendo,De Valparaíso,E3,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,1.98
+5706,Santa María,De Valparaíso,E3,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,2.15
+5801,Quilpué,De Valparaíso,E6,0.4286,Sin patrón,0.5714,0.5,Sin patrón,2.8
+5802,Limache,De Valparaíso,E5,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,3.61
+5803,Olmué,De Valparaíso,E3,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,3.74
+5804,Villa Alemana,De Valparaíso,E6,0.4286,Sin patrón,0.7143,0.2266,Sospecha moderada (veg.),4.31
+6101,Rancagua,Del Libertador General Bernardo O'Higgins,E6,0.4286,Sin patrón,0.1429,0.9922,Sin patrón,1.95
+6104,Coltauco,Del Libertador General Bernardo O'Higgins,E3,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,3.46
+6105,Doñihue,Del Libertador General Bernardo O'Higgins,E4,0.4286,Sin patrón,0.5714,0.5,Sin patrón,2.37
+6106,Graneros,Del Libertador General Bernardo O'Higgins,E4,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,2.54
+6107,Las Cabras,Del Libertador General Bernardo O'Higgins,E4,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,3.69
+6108,Machalí,Del Libertador General Bernardo O'Higgins,E5,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,7.06
+6109,Malloa,Del Libertador General Bernardo O'Higgins,E3,0.4286,Sin patrón,0.5714,0.5,Sin patrón,1.59
+6110,Mostazal,Del Libertador General Bernardo O'Higgins,E4,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,3.27
+6112,Peumo,Del Libertador General Bernardo O'Higgins,E3,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,1.37
+6113,Pichidegua,Del Libertador General Bernardo O'Higgins,E4,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,2.29
+6115,Rengo,Del Libertador General Bernardo O'Higgins,E5,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,2.65
+6116,Requínoa,Del Libertador General Bernardo O'Higgins,E4,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,3.12
+6117,San Vicente,Del Libertador General Bernardo O'Higgins,E5,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,2.48
+6201,Pichilemu,Del Libertador General Bernardo O'Higgins,E3,0.4286,Sin patrón,0.5714,0.5,Sin patrón,7.43
+6301,San Fernando,Del Libertador General Bernardo O'Higgins,E5,0.4286,Sin patrón,0.1429,0.9922,Sin patrón,1.97
+6303,Chimbarongo,Del Libertador General Bernardo O'Higgins,E5,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,2.22
+6305,Nancagua,Del Libertador General Bernardo O'Higgins,E3,0.4286,Sin patrón,0.5714,0.5,Sin patrón,1.85
+6306,Palmilla,Del Libertador General Bernardo O'Higgins,E2,0.4286,Sin patrón,0.5714,0.5,Sin patrón,1.98
+6307,Peralillo,Del Libertador General Bernardo O'Higgins,E2,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,2.21
+6310,Santa Cruz,Del Libertador General Bernardo O'Higgins,E5,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,2.49
+7101,Talca,Del Maule,E6,0.4286,Sin patrón,0.1429,0.9922,Sin patrón,2.31
+7102,Constitución,Del Maule,E5,0.4286,Sin patrón,0.1429,0.9922,Sin patrón,1.31
+7105,Maule,Del Maule,E4,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,9.63
+7109,San Clemente,Del Maule,E5,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,2.71
+7201,Cauquenes,Del Maule,E5,0.4286,Sin patrón,0.0,1.0,Sin patrón,0.76
+7301,Curicó,Del Maule,E6,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,3.02
+7302,Hualañé,Del Maule,E2,0.4286,Sin patrón,0.5714,0.5,Sin patrón,1.9
+7304,Molina,Del Maule,E5,0.4286,Sin patrón,0.5714,0.5,Sin patrón,2.25
+7305,Rauco,Del Maule,E2,0.4286,Sin patrón,0.5714,0.5,Sin patrón,2.24
+7306,Romeral,Del Maule,E3,0.4286,Sin patrón,0.5714,0.5,Sin patrón,2.7
+7307,Sagrada Familia,Del Maule,E3,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,2.06
+7308,Teno,Del Maule,E4,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,2.84
+7401,Linares,Del Maule,E6,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,1.96
+7402,Colbún,Del Maule,E4,0.4286,Sin patrón,0.5714,0.5,Sin patrón,3.74
+7403,Longaví,Del Maule,E4,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,2.84
+7404,Parral,Del Maule,E5,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,1.62
+7405,Retiro,Del Maule,E4,0.4286,Sin patrón,0.7143,0.2266,Sospecha moderada (veg.),3.42
+7406,San Javier,Del Maule,E5,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,2.62
+7408,Yerbas Buenas,Del Maule,E3,0.4286,Sin patrón,0.5714,0.5,Sin patrón,3.6
+8102,Coronel,Del Biobío,E6,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,2.36
+8103,Chiguayante,Del Biobío,E5,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,2.51
+8105,Hualqui,Del Biobío,E4,0.4286,Sin patrón,0.5714,0.5,Sin patrón,2.78
+8108,San Pedro de la Paz,Del Biobío,E5,0.4286,Sin patrón,0.5714,0.5,Sin patrón,5.83
+8111,Tomé,Del Biobío,E5,0.4286,Sin patrón,0.1429,0.9922,Sin patrón,1.12
+8201,Lebu,Del Biobío,E4,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,1.1
+8202,Arauco,Del Biobío,E5,0.4286,Sin patrón,0.5714,0.5,Sin patrón,1.84
+8203,Cañete,Del Biobío,E5,0.4286,Sin patrón,0.0,1.0,Sin patrón,1.67
+8205,Curanilahue,Del Biobío,E5,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,1.22
+8206,Los Álamos,Del Biobío,E4,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,2.57
+8301,Los Ángeles,Del Biobío,E6,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,3.25
+8303,Cabrero,Del Biobío,E4,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,2.78
+8306,Nacimiento,Del Biobío,E4,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,1.25
+8311,Santa Bárbara,Del Biobío,E3,0.4286,Sin patrón,0.1429,0.9922,Sin patrón,1.24
+8312,Tucapel,Del Biobío,E3,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,2.4
+8313,Yumbel,Del Biobío,E4,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,1.57
+9101,Temuco,De la Araucanía,E6,0.4286,Sin patrón,0.1429,0.9922,Sin patrón,2.18
+9105,Freire,De la Araucanía,E4,0.4286,Sin patrón,0.5714,0.5,Sin patrón,1.37
+9108,Lautaro,De la Araucanía,E5,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,2.71
+9109,Loncoche,De la Araucanía,E4,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,1.75
+9111,Nueva Imperial,De la Araucanía,E5,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,1.46
+9112,Padre Las Casas,De la Araucanía,E5,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,3.6
+9114,Pitrufquén,De la Araucanía,E4,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,2.54
+9115,Pucón,De la Araucanía,E4,0.4286,Sin patrón,0.5714,0.5,Sin patrón,6.31
+9119,Vilcún,De la Araucanía,E4,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,2.92
+9120,Villarrica,De la Araucanía,E5,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,4.71
+9208,Purén,De la Araucanía,E3,0.4286,Sin patrón,0.5714,0.5,Sin patrón,1.15
+9211,Victoria,De la Araucanía,E5,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,0.94
+10101,Puerto Montt,De los Lagos,E6,0.4286,Sin patrón,0.1429,0.9922,Sin patrón,4.43
+10102,Calbuco,De los Lagos,E5,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,2.13
+10105,Frutillar,De los Lagos,E3,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,5.74
+10106,Los Muermos,De los Lagos,E3,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,1.81
+10107,Llanquihue,De los Lagos,E3,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,2.45
+10109,Puerto Varas,De los Lagos,E5,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,5.64
+10201,Castro,De los Lagos,E5,0.4286,Sin patrón,0.1429,0.9922,Sin patrón,2.77
+10203,Chonchi,De los Lagos,E3,0.4286,Sin patrón,0.5714,0.5,Sin patrón,2.93
+10205,Dalcahue,De los Lagos,E3,0.4286,Sin patrón,0.5714,0.5,Sin patrón,4.24
+10208,Quellón,De los Lagos,E4,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,3.24
+10301,Osorno,De los Lagos,E6,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,1.28
+10402,Futaleufú,De los Lagos,E1,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,2.31
+11101,Coyhaique,De Aysén del General Carlos Ibáñez del Campo,E5,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,1.4
+11201,Aysén,De Aysén del General Carlos Ibáñez del Campo,E4,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,1.52
+11301,Cochrane,De Aysén del General Carlos Ibáñez del Campo,E1,0.4286,Sin patrón,0.1429,0.9922,Sin patrón,1.85
+12101,Punta Arenas,De Magallanes y de la Antártica Chilena,E6,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,1.09
+12301,Porvenir,De Magallanes y de la Antártica Chilena,E2,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,1.64
+13107,Huechuraba,Metropolitana de Santiago,E5,0.4286,Sin patrón,0.5714,0.5,Sin patrón,3.86
+13108,Independencia,Metropolitana de Santiago,E6,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,3.42
+13110,La Florida,Metropolitana de Santiago,E6,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,1.3
+13112,La Pintana,Metropolitana de Santiago,E6,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,1.77
+13114,Las Condes,Metropolitana de Santiago,E6,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,2.94
+13115,Lo Barnechea,Metropolitana de Santiago,E5,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,5.96
+13119,Maipú,Metropolitana de Santiago,E6,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,2.58
+13120,Ñuñoa,Metropolitana de Santiago,E6,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,3.22
+13122,Peñalolén,Metropolitana de Santiago,E6,0.4286,Sin patrón,0.5714,0.5,Sin patrón,1.85
+13124,Pudahuel,Metropolitana de Santiago,E6,0.4286,Sin patrón,0.5714,0.5,Sin patrón,2.55
+13125,Quilicura,Metropolitana de Santiago,E6,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,5.09
+13128,Renca,Metropolitana de Santiago,E6,0.4286,Sin patrón,0.5714,0.5,Sin patrón,1.35
+13130,San Miguel,Metropolitana de Santiago,E6,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,3.46
+13132,Vitacura,Metropolitana de Santiago,E6,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,2.31
+13201,Puente Alto,Metropolitana de Santiago,E6,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,3.88
+13202,Pirque,Metropolitana de Santiago,E4,0.4286,Sin patrón,0.5714,0.5,Sin patrón,4.32
+13203,San José de Maipo,Metropolitana de Santiago,E3,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,1.9
+13301,Colina,Metropolitana de Santiago,E5,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,7.73
+13302,Lampa,Metropolitana de Santiago,E5,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,10.21
+13303,Tiltil,Metropolitana de Santiago,E3,0.4286,Sin patrón,0.5714,0.5,Sin patrón,3.38
+13401,San Bernardo,Metropolitana de Santiago,E6,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,1.88
+13402,Buin,Metropolitana de Santiago,E5,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,6.05
+13404,Paine,Metropolitana de Santiago,E5,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,5.07
+13501,Melipilla,Metropolitana de Santiago,E6,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,3.19
+13503,Curacaví,Metropolitana de Santiago,E4,0.4286,Sin patrón,0.1429,0.9922,Sin patrón,4.71
+13504,María Pinto,Metropolitana de Santiago,E2,0.4286,Sin patrón,0.8571,0.0625,Probable (veg.),5.03
+13601,Talagante,Metropolitana de Santiago,E5,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,3.26
+13602,El Monte,Metropolitana de Santiago,E4,0.4286,Sin patrón,0.5714,0.5,Sin patrón,3.16
+13603,Isla de Maipo,Metropolitana de Santiago,E4,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,4.49
+13604,Padre Hurtado,Metropolitana de Santiago,E5,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,8.13
+13605,Peñaflor,Metropolitana de Santiago,E5,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,2.87
+14101,Valdivia,De los Ríos,E6,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,2.49
+14103,Lanco,De los Ríos,E4,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,2.04
+14104,Los Lagos,De los Ríos,E4,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,1.65
+14106,Mariquina,De los Ríos,E4,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,3.34
+14107,Paillaco,De los Ríos,E4,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,1.37
+14108,Panguipulli,De los Ríos,E5,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,2.43
+15101,Arica,De Arica y Parinacota,E6,0.4286,Sin patrón,0.0,1.0,Sin patrón,2.79
+16101,Chillán,De Ñuble,E6,0.4286,Sin patrón,0.1429,0.9922,Sin patrón,2.16
+16102,Bulnes,De Ñuble,E4,0.4286,Sin patrón,0.2857,0.9375,Sin patrón,1.5
+16103,Chillán Viejo,De Ñuble,E4,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,4.88
+16109,Yungay,De Ñuble,E4,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,2.19
+16201,Quirihue,De Ñuble,E3,0.4286,Sin patrón,0.4286,0.7734,Sin patrón,0.95
+16301,San Carlos,De Ñuble,E5,0.4286,Sin patrón,0.1429,0.9922,Sin patrón,1.42
+4303,Monte Patria,De Coquimbo,E4,0.2857,Sin patrón,0.2857,0.9375,Sin patrón,1.32
+8110,Talcahuano,Del Biobío,E6,0.2857,Sin patrón,0.4286,0.7734,Sin patrón,0.63
+8304,Laja,Del Biobío,E4,0.2857,Sin patrón,0.2857,0.9375,Sin patrón,0.72
+9202,Collipulli,De la Araucanía,E4,0.2857,Sin patrón,0.4286,0.7734,Sin patrón,1.0
+10202,Ancud,De los Lagos,E5,0.2857,Sin patrón,0.4286,0.7734,Sin patrón,1.21
+12202,Antártica,De Magallanes y de la Antártica Chilena,E1,0.2857,Sin patrón,,,,13.73
+13102,Cerrillos,Metropolitana de Santiago,E5,0.2857,Sin patrón,0.4286,0.7734,Sin patrón,0.99
+13105,El Bosque,Metropolitana de Santiago,E6,0.2857,Sin patrón,0.5714,0.5,Sin patrón,1.19
+13123,Providencia,Metropolitana de Santiago,E6,0.2857,Sin patrón,0.2857,0.9375,Sin patrón,1.49
+14204,Río Bueno,De los Ríos,E5,0.2857,Sin patrón,0.1429,0.9922,Sin patrón,0.93

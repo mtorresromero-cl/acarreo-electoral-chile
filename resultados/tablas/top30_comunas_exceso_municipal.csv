@@ -1,0 +1,31 @@
+codigo_comuna,nombre_comuna,quintil_tamaño,region,ratio_exceso,padron_base_2013,categoria_tamaño
+5605,El Tabo,Q2,De Valparaíso,13.33638095963491,8442,pequeña
+6202,La Estrella,Q1,Del Libertador General Bernardo O'Higgins,11.347981169378285,3183,muy_pequeña
+9115,Pucón,Q4,De la Araucanía,11.061789343719395,22850,mediana
+6205,Navidad,Q1,Del Libertador General Bernardo O'Higgins,11.032408379303918,5408,pequeña
+5405,Zapallar,Q1,De Valparaíso,10.625171356892306,6878,pequeña
+6203,Litueche,Q1,Del Libertador General Bernardo O'Higgins,10.610786784453905,5485,pequeña
+11303,Tortel,Q1,De Aysén del General Carlos Ibáñez del Campo,10.171703770030884,483,muy_pequeña
+5403,Papudo,Q1,De Valparaíso,9.85808889906056,4893,muy_pequeña
+6201,Pichilemu,Q3,Del Libertador General Bernardo O'Higgins,9.517036315663765,12091,pequeña
+5602,Algarrobo,Q2,De Valparaíso,9.271769137313866,10793,pequeña
+16305,San Nicolás,Q2,De Ñuble,7.921551122551565,9578,pequeña
+5105,Puchuncaví,Q3,De Valparaíso,7.920276765919048,12751,pequeña
+5103,Concón,Q4,De Valparaíso,7.817561272756215,31614,mediana
+5604,El Quisco,Q2,De Valparaíso,7.520596022557193,10476,pequeña
+6206,Paredones,Q1,Del Libertador General Bernardo O'Higgins,6.937839915372898,6095,pequeña
+10105,Frutillar,Q3,De los Lagos,6.882158514337014,14068,pequeña
+9120,Villarrica,Q4,De la Araucanía,6.756686284548908,47295,mediana
+6309,Pumanque,Q1,Del Libertador General Bernardo O'Higgins,6.415056071599494,3571,muy_pequeña
+9121,Cholchol,Q2,De la Araucanía,6.1719227629829705,9199,pequeña
+11102,Lago Verde,Q1,De Aysén del General Carlos Ibáñez del Campo,5.665459458225318,1029,muy_pequeña
+10109,Puerto Varas,Q4,De los Lagos,5.169387317409079,34318,mediana
+10306,San Juan de la Costa,Q2,De los Lagos,5.0483661177872134,7549,pequeña
+14203,Lago Ranco,Q2,De los Ríos,4.790353151653281,8752,pequeña
+14202,Futrono,Q3,De los Ríos,4.603268370217932,13208,pequeña
+8314,Alto Biobío,Q1,Del Biobío,4.513431227336898,4917,muy_pequeña
+11402,Río Ibáñez,Q1,De Aysén del General Carlos Ibáñez del Campo,4.450467461199626,2559,muy_pequeña
+6204,Marchigüe,Q1,Del Libertador General Bernardo O'Higgins,4.383132637218483,6438,pequeña
+10205,Dalcahue,Q2,De los Lagos,4.342793937692439,10717,pequeña
+9104,Curarrehue,Q2,De la Araucanía,4.102322945618403,7616,pequeña
+16202,Cobquecura,Q1,De Ñuble,4.0139566377134175,5212,pequeña

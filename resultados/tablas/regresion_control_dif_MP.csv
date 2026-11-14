@@ -1,0 +1,9 @@
+Variable,Modelo 1,Modelo 2
+Constante,74.819***,74.551***
+Log(padrón 2013),-7.262***,-7.235***
+Ruralidad (dummy),1.526*,1.544*
+Patrón confirmado,—,0.719
+Dummies de región (15),Incluidas,Incluidas
+N,345,345
+R²,0.875,0.875
+R² ajustado,0.869,0.868

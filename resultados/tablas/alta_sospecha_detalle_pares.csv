@@ -1,0 +1,232 @@
+codigo_comuna,par,label,padron_a,padron_b,delta,delta_pct,direccion_observada,direccion_esperada,acierto,nombre_comuna,region,estrato
+1403,1,M12→P13,2841,2601,-240,-8.45,baja,baja,1,Colchane,De Tarapacá,E1
+1403,2,P13→M16,2601,3765,1164,44.75,sube,sube,1,Colchane,De Tarapacá,E1
+1403,3,M16→P17,3765,3379,-386,-10.25,baja,baja,1,Colchane,De Tarapacá,E1
+1403,4,P17→M21,3379,3463,84,2.49,sube,sube,1,Colchane,De Tarapacá,E1
+1403,5,M21→P21,3463,3217,-246,-7.1,baja,baja,1,Colchane,De Tarapacá,E1
+1403,6,P21→M24,3217,2744,-473,-14.7,baja,sube,0,Colchane,De Tarapacá,E1
+1403,7,M24→P25,2744,2030,-714,-26.02,baja,baja,1,Colchane,De Tarapacá,E1
+1404,1,M12→P13,9866,9135,-731,-7.41,baja,baja,1,Huara,De Tarapacá,E2
+1404,2,P13→M16,9135,9294,159,1.74,sube,sube,1,Huara,De Tarapacá,E2
+1404,3,M16→P17,9294,9046,-248,-2.67,baja,baja,1,Huara,De Tarapacá,E2
+1404,4,P17→M21,9046,9373,327,3.61,sube,sube,1,Huara,De Tarapacá,E2
+1404,5,M21→P21,9373,9045,-328,-3.5,baja,baja,1,Huara,De Tarapacá,E2
+1404,6,P21→M24,9045,4140,-4905,-54.23,baja,sube,0,Huara,De Tarapacá,E2
+1404,7,M24→P25,4140,3701,-439,-10.6,baja,baja,1,Huara,De Tarapacá,E2
+1405,1,M12→P13,4719,4567,-152,-3.22,baja,baja,1,Pica,De Tarapacá,E1
+1405,2,P13→M16,4567,5100,533,11.67,sube,sube,1,Pica,De Tarapacá,E1
+1405,3,M16→P17,5100,5000,-100,-1.96,baja,baja,1,Pica,De Tarapacá,E1
+1405,4,P17→M21,5000,5779,779,15.58,sube,sube,1,Pica,De Tarapacá,E1
+1405,5,M21→P21,5779,5663,-116,-2.01,baja,baja,1,Pica,De Tarapacá,E1
+1405,6,P21→M24,5663,6291,628,11.09,sube,sube,1,Pica,De Tarapacá,E1
+1405,7,M24→P25,6291,6220,-71,-1.13,baja,baja,1,Pica,De Tarapacá,E1
+3302,1,M12→P13,4990,4791,-199,-3.99,baja,baja,1,Alto del Carmen,De Atacama,E1
+3302,2,P13→M16,4791,4858,67,1.4,sube,sube,1,Alto del Carmen,De Atacama,E1
+3302,3,M16→P17,4858,4786,-72,-1.48,baja,baja,1,Alto del Carmen,De Atacama,E1
+3302,4,P17→M21,4786,5202,416,8.69,sube,sube,1,Alto del Carmen,De Atacama,E1
+3302,5,M21→P21,5202,5148,-54,-1.04,baja,baja,1,Alto del Carmen,De Atacama,E1
+3302,6,P21→M24,5148,4958,-190,-3.69,baja,sube,0,Alto del Carmen,De Atacama,E1
+3302,7,M24→P25,4958,4863,-95,-1.92,baja,baja,1,Alto del Carmen,De Atacama,E1
+4103,1,M12→P13,11012,10965,-47,-0.43,baja,baja,1,Andacollo,De Coquimbo,E3
+4103,2,P13→M16,10965,11013,48,0.44,sube,sube,1,Andacollo,De Coquimbo,E3
+4103,3,M16→P17,11013,11040,27,0.25,sube,baja,0,Andacollo,De Coquimbo,E3
+4103,4,P17→M21,11040,11296,256,2.32,sube,sube,1,Andacollo,De Coquimbo,E3
+4103,5,M21→P21,11296,11278,-18,-0.16,baja,baja,1,Andacollo,De Coquimbo,E3
+4103,6,P21→M24,11278,11308,30,0.27,sube,sube,1,Andacollo,De Coquimbo,E3
+4103,7,M24→P25,11308,11278,-30,-0.27,baja,baja,1,Andacollo,De Coquimbo,E3
+4104,1,M12→P13,4171,3997,-174,-4.17,baja,baja,1,La Higuera,De Coquimbo,E1
+4104,2,P13→M16,3997,4168,171,4.28,sube,sube,1,La Higuera,De Coquimbo,E1
+4104,3,M16→P17,4168,4162,-6,-0.14,baja,baja,1,La Higuera,De Coquimbo,E1
+4104,4,P17→M21,4162,4505,343,8.24,sube,sube,1,La Higuera,De Coquimbo,E1
+4104,5,M21→P21,4505,4487,-18,-0.4,baja,baja,1,La Higuera,De Coquimbo,E1
+4104,6,P21→M24,4487,5035,548,12.21,sube,sube,1,La Higuera,De Coquimbo,E1
+4104,7,M24→P25,5035,4844,-191,-3.79,baja,baja,1,La Higuera,De Coquimbo,E1
+5404,1,M12→P13,9014,8969,-45,-0.5,baja,baja,1,Petorca,De Valparaíso,E2
+5404,2,P13→M16,8969,9069,100,1.11,sube,sube,1,Petorca,De Valparaíso,E2
+5404,3,M16→P17,9069,9119,50,0.55,sube,baja,0,Petorca,De Valparaíso,E2
+5404,4,P17→M21,9119,9462,343,3.76,sube,sube,1,Petorca,De Valparaíso,E2
+5404,5,M21→P21,9462,9415,-47,-0.5,baja,baja,1,Petorca,De Valparaíso,E2
+5404,6,P21→M24,9415,9465,50,0.53,sube,sube,1,Petorca,De Valparaíso,E2
+5404,7,M24→P25,9465,9445,-20,-0.21,baja,baja,1,Petorca,De Valparaíso,E2
+6206,1,M12→P13,6196,6095,-101,-1.63,baja,baja,1,Paredones,Del Libertador General Bernardo O'Higgins,E2
+6206,2,P13→M16,6095,6581,486,7.97,sube,sube,1,Paredones,Del Libertador General Bernardo O'Higgins,E2
+6206,3,M16→P17,6581,6587,6,0.09,sube,baja,0,Paredones,Del Libertador General Bernardo O'Higgins,E2
+6206,4,P17→M21,6587,7074,487,7.39,sube,sube,1,Paredones,Del Libertador General Bernardo O'Higgins,E2
+6206,5,M21→P21,7074,7049,-25,-0.35,baja,baja,1,Paredones,Del Libertador General Bernardo O'Higgins,E2
+6206,6,P21→M24,7049,7480,431,6.11,sube,sube,1,Paredones,Del Libertador General Bernardo O'Higgins,E2
+6206,7,M24→P25,7480,7382,-98,-1.31,baja,baja,1,Paredones,Del Libertador General Bernardo O'Higgins,E2
+6309,1,M12→P13,3702,3571,-131,-3.54,baja,baja,1,Pumanque,Del Libertador General Bernardo O'Higgins,E1
+6309,2,P13→M16,3571,3903,332,9.3,sube,sube,1,Pumanque,Del Libertador General Bernardo O'Higgins,E1
+6309,3,M16→P17,3903,3833,-70,-1.79,baja,baja,1,Pumanque,Del Libertador General Bernardo O'Higgins,E1
+6309,4,P17→M21,3833,4333,500,13.04,sube,sube,1,Pumanque,Del Libertador General Bernardo O'Higgins,E1
+6309,5,M21→P21,4333,4262,-71,-1.64,baja,baja,1,Pumanque,Del Libertador General Bernardo O'Higgins,E1
+6309,6,P21→M24,4262,4481,219,5.14,sube,sube,1,Pumanque,Del Libertador General Bernardo O'Higgins,E1
+6309,7,M24→P25,4481,4490,9,0.2,sube,baja,0,Pumanque,Del Libertador General Bernardo O'Higgins,E1
+7107,1,M12→P13,9956,9611,-345,-3.47,baja,baja,1,Pencahue,Del Maule,E2
+7107,2,P13→M16,9611,10320,709,7.38,sube,sube,1,Pencahue,Del Maule,E2
+7107,3,M16→P17,10320,10231,-89,-0.86,baja,baja,1,Pencahue,Del Maule,E2
+7107,4,P17→M21,10231,10505,274,2.68,sube,sube,1,Pencahue,Del Maule,E2
+7107,5,M21→P21,10505,10371,-134,-1.28,baja,baja,1,Pencahue,Del Maule,E2
+7107,6,P21→M24,10371,10466,95,0.92,sube,sube,1,Pencahue,Del Maule,E2
+7107,7,M24→P25,10466,10244,-222,-2.12,baja,baja,1,Pencahue,Del Maule,E2
+7202,1,M12→P13,9119,9070,-49,-0.54,baja,baja,1,Chanco,Del Maule,E2
+7202,2,P13→M16,9070,9209,139,1.53,sube,sube,1,Chanco,Del Maule,E2
+7202,3,M16→P17,9209,9193,-16,-0.17,baja,baja,1,Chanco,Del Maule,E2
+7202,4,P17→M21,9193,9488,295,3.21,sube,sube,1,Chanco,Del Maule,E2
+7202,5,M21→P21,9488,9369,-119,-1.25,baja,baja,1,Chanco,Del Maule,E2
+7202,6,P21→M24,9369,9399,30,0.32,sube,sube,1,Chanco,Del Maule,E2
+7202,7,M24→P25,9399,9203,-196,-2.09,baja,baja,1,Chanco,Del Maule,E2
+7303,1,M12→P13,6693,6583,-110,-1.64,baja,baja,1,Licantén,Del Maule,E2
+7303,2,P13→M16,6583,6827,244,3.71,sube,sube,1,Licantén,Del Maule,E2
+7303,3,M16→P17,6827,6787,-40,-0.59,baja,baja,1,Licantén,Del Maule,E2
+7303,4,P17→M21,6787,6863,76,1.12,sube,sube,1,Licantén,Del Maule,E2
+7303,5,M21→P21,6863,6897,34,0.5,sube,baja,0,Licantén,Del Maule,E2
+7303,6,P21→M24,6897,7016,119,1.73,sube,sube,1,Licantén,Del Maule,E2
+7303,7,M24→P25,7016,6956,-60,-0.86,baja,baja,1,Licantén,Del Maule,E2
+7309,1,M12→P13,4898,4722,-176,-3.59,baja,baja,1,Vichuquén,Del Maule,E1
+7309,2,P13→M16,4722,5041,319,6.76,sube,sube,1,Vichuquén,Del Maule,E1
+7309,3,M16→P17,5041,4965,-76,-1.51,baja,baja,1,Vichuquén,Del Maule,E1
+7309,4,P17→M21,4965,5474,509,10.25,sube,sube,1,Vichuquén,Del Maule,E1
+7309,5,M21→P21,5474,5335,-139,-2.54,baja,baja,1,Vichuquén,Del Maule,E1
+7309,6,P21→M24,5335,5119,-216,-4.05,baja,sube,0,Vichuquén,Del Maule,E1
+7309,7,M24→P25,5119,4923,-196,-3.83,baja,baja,1,Vichuquén,Del Maule,E1
+8302,1,M12→P13,4363,4289,-74,-1.7,baja,baja,1,Antuco,Del Biobío,E1
+8302,2,P13→M16,4289,4378,89,2.08,sube,sube,1,Antuco,Del Biobío,E1
+8302,3,M16→P17,4378,4440,62,1.42,sube,baja,0,Antuco,Del Biobío,E1
+8302,4,P17→M21,4440,4718,278,6.26,sube,sube,1,Antuco,Del Biobío,E1
+8302,5,M21→P21,4718,4687,-31,-0.66,baja,baja,1,Antuco,Del Biobío,E1
+8302,6,P21→M24,4687,4747,60,1.28,sube,sube,1,Antuco,Del Biobío,E1
+8302,7,M24→P25,4747,4665,-82,-1.73,baja,baja,1,Antuco,Del Biobío,E1
+8308,1,M12→P13,4256,4147,-109,-2.56,baja,baja,1,Quilaco,Del Biobío,E1
+8308,2,P13→M16,4147,4158,11,0.27,sube,sube,1,Quilaco,Del Biobío,E1
+8308,3,M16→P17,4158,4150,-8,-0.19,baja,baja,1,Quilaco,Del Biobío,E1
+8308,4,P17→M21,4150,4360,210,5.06,sube,sube,1,Quilaco,Del Biobío,E1
+8308,5,M21→P21,4360,4359,-1,-0.02,baja,baja,1,Quilaco,Del Biobío,E1
+8308,6,P21→M24,4359,4589,230,5.28,sube,sube,1,Quilaco,Del Biobío,E1
+8308,7,M24→P25,4589,4551,-38,-0.83,baja,baja,1,Quilaco,Del Biobío,E1
+9113,1,M12→P13,6304,6276,-28,-0.44,baja,baja,1,Perquenco,De la Araucanía,E2
+9113,2,P13→M16,6276,6347,71,1.13,sube,sube,1,Perquenco,De la Araucanía,E2
+9113,3,M16→P17,6347,6379,32,0.5,sube,baja,0,Perquenco,De la Araucanía,E2
+9113,4,P17→M21,6379,6821,442,6.93,sube,sube,1,Perquenco,De la Araucanía,E2
+9113,5,M21→P21,6821,6814,-7,-0.1,baja,baja,1,Perquenco,De la Araucanía,E2
+9113,6,P21→M24,6814,7101,287,4.21,sube,sube,1,Perquenco,De la Araucanía,E2
+9113,7,M24→P25,7101,7066,-35,-0.49,baja,baja,1,Perquenco,De la Araucanía,E2
+9209,1,M12→P13,8840,8791,-49,-0.55,baja,baja,1,Renaico,De la Araucanía,E2
+9209,2,P13→M16,8791,9052,261,2.97,sube,sube,1,Renaico,De la Araucanía,E2
+9209,3,M16→P17,9052,9168,116,1.28,sube,baja,0,Renaico,De la Araucanía,E2
+9209,4,P17→M21,9168,9886,718,7.83,sube,sube,1,Renaico,De la Araucanía,E2
+9209,5,M21→P21,9886,9806,-80,-0.81,baja,baja,1,Renaico,De la Araucanía,E2
+9209,6,P21→M24,9806,9998,192,1.96,sube,sube,1,Renaico,De la Araucanía,E2
+9209,7,M24→P25,9998,9962,-36,-0.36,baja,baja,1,Renaico,De la Araucanía,E2
+10103,1,M12→P13,4399,4298,-101,-2.3,baja,baja,1,Cochamó,De los Lagos,E1
+10103,2,P13→M16,4298,4477,179,4.16,sube,sube,1,Cochamó,De los Lagos,E1
+10103,3,M16→P17,4477,4438,-39,-0.87,baja,baja,1,Cochamó,De los Lagos,E1
+10103,4,P17→M21,4438,4642,204,4.6,sube,sube,1,Cochamó,De los Lagos,E1
+10103,5,M21→P21,4642,4636,-6,-0.13,baja,baja,1,Cochamó,De los Lagos,E1
+10103,6,P21→M24,4636,4773,137,2.96,sube,sube,1,Cochamó,De los Lagos,E1
+10103,7,M24→P25,4773,4654,-119,-2.49,baja,baja,1,Cochamó,De los Lagos,E1
+10104,1,M12→P13,11708,11693,-15,-0.13,baja,baja,1,Fresia,De los Lagos,E3
+10104,2,P13→M16,11693,11851,158,1.35,sube,sube,1,Fresia,De los Lagos,E3
+10104,3,M16→P17,11851,12019,168,1.42,sube,baja,0,Fresia,De los Lagos,E3
+10104,4,P17→M21,12019,12233,214,1.78,sube,sube,1,Fresia,De los Lagos,E3
+10104,5,M21→P21,12233,12172,-61,-0.5,baja,baja,1,Fresia,De los Lagos,E3
+10104,6,P21→M24,12172,12565,393,3.23,sube,sube,1,Fresia,De los Lagos,E3
+10104,7,M24→P25,12565,12552,-13,-0.1,baja,baja,1,Fresia,De los Lagos,E3
+10207,1,M12→P13,5741,5636,-105,-1.83,baja,baja,1,Queilén,De los Lagos,E1
+10207,2,P13→M16,5636,5979,343,6.09,sube,sube,1,Queilén,De los Lagos,E1
+10207,3,M16→P17,5979,5957,-22,-0.37,baja,baja,1,Queilén,De los Lagos,E1
+10207,4,P17→M21,5957,6325,368,6.18,sube,sube,1,Queilén,De los Lagos,E1
+10207,5,M21→P21,6325,6234,-91,-1.44,baja,baja,1,Queilén,De los Lagos,E1
+10207,6,P21→M24,6234,6121,-113,-1.81,baja,sube,0,Queilén,De los Lagos,E1
+10207,7,M24→P25,6121,5980,-141,-2.3,baja,baja,1,Queilén,De los Lagos,E1
+10209,1,M12→P13,8477,8381,-96,-1.13,baja,baja,1,Quemchi,De los Lagos,E2
+10209,2,P13→M16,8381,8752,371,4.43,sube,sube,1,Quemchi,De los Lagos,E2
+10209,3,M16→P17,8752,8795,43,0.49,sube,baja,0,Quemchi,De los Lagos,E2
+10209,4,P17→M21,8795,9067,272,3.09,sube,sube,1,Quemchi,De los Lagos,E2
+10209,5,M21→P21,9067,8963,-104,-1.15,baja,baja,1,Quemchi,De los Lagos,E2
+10209,6,P21→M24,8963,8983,20,0.22,sube,sube,1,Quemchi,De los Lagos,E2
+10209,7,M24→P25,8983,8903,-80,-0.89,baja,baja,1,Quemchi,De los Lagos,E2
+10307,1,M12→P13,9623,9468,-155,-1.61,baja,baja,1,San Pablo,De los Lagos,E2
+10307,2,P13→M16,9468,9698,230,2.43,sube,sube,1,San Pablo,De los Lagos,E2
+10307,3,M16→P17,9698,9721,23,0.24,sube,baja,0,San Pablo,De los Lagos,E2
+10307,4,P17→M21,9721,10188,467,4.8,sube,sube,1,San Pablo,De los Lagos,E2
+10307,5,M21→P21,10188,10152,-36,-0.35,baja,baja,1,San Pablo,De los Lagos,E2
+10307,6,P21→M24,10152,10231,79,0.78,sube,sube,1,San Pablo,De los Lagos,E2
+10307,7,M24→P25,10231,10148,-83,-0.81,baja,baja,1,San Pablo,De los Lagos,E2
+11102,1,M12→P13,1100,1029,-71,-6.45,baja,baja,1,Lago Verde,De Aysén del General Carlos Ibáñez del Campo,E1
+11102,2,P13→M16,1029,1301,272,26.43,sube,sube,1,Lago Verde,De Aysén del General Carlos Ibáñez del Campo,E1
+11102,3,M16→P17,1301,1196,-105,-8.07,baja,baja,1,Lago Verde,De Aysén del General Carlos Ibáñez del Campo,E1
+11102,4,P17→M21,1196,1329,133,11.12,sube,sube,1,Lago Verde,De Aysén del General Carlos Ibáñez del Campo,E1
+11102,5,M21→P21,1329,1247,-82,-6.17,baja,baja,1,Lago Verde,De Aysén del General Carlos Ibáñez del Campo,E1
+11102,6,P21→M24,1247,1261,14,1.12,sube,sube,1,Lago Verde,De Aysén del General Carlos Ibáñez del Campo,E1
+11102,7,M24→P25,1261,1141,-120,-9.52,baja,baja,1,Lago Verde,De Aysén del General Carlos Ibáñez del Campo,E1
+11203,1,M12→P13,1455,1398,-57,-3.92,baja,baja,1,Guaitecas,De Aysén del General Carlos Ibáñez del Campo,E1
+11203,2,P13→M16,1398,1618,220,15.74,sube,sube,1,Guaitecas,De Aysén del General Carlos Ibáñez del Campo,E1
+11203,3,M16→P17,1618,1590,-28,-1.73,baja,baja,1,Guaitecas,De Aysén del General Carlos Ibáñez del Campo,E1
+11203,4,P17→M21,1590,1744,154,9.69,sube,sube,1,Guaitecas,De Aysén del General Carlos Ibáñez del Campo,E1
+11203,5,M21→P21,1744,1696,-48,-2.75,baja,baja,1,Guaitecas,De Aysén del General Carlos Ibáñez del Campo,E1
+11203,6,P21→M24,1696,1557,-139,-8.2,baja,sube,0,Guaitecas,De Aysén del General Carlos Ibáñez del Campo,E1
+11203,7,M24→P25,1557,1539,-18,-1.16,baja,baja,1,Guaitecas,De Aysén del General Carlos Ibáñez del Campo,E1
+11302,1,M12→P13,697,641,-56,-8.03,baja,baja,1,O'Higgins,De Aysén del General Carlos Ibáñez del Campo,E1
+11302,2,P13→M16,641,740,99,15.44,sube,sube,1,O'Higgins,De Aysén del General Carlos Ibáñez del Campo,E1
+11302,3,M16→P17,740,699,-41,-5.54,baja,baja,1,O'Higgins,De Aysén del General Carlos Ibáñez del Campo,E1
+11302,4,P17→M21,699,791,92,13.16,sube,sube,1,O'Higgins,De Aysén del General Carlos Ibáñez del Campo,E1
+11302,5,M21→P21,791,758,-33,-4.17,baja,baja,1,O'Higgins,De Aysén del General Carlos Ibáñez del Campo,E1
+11302,6,P21→M24,758,829,71,9.37,sube,sube,1,O'Higgins,De Aysén del General Carlos Ibáñez del Campo,E1
+11302,7,M24→P25,829,794,-35,-4.22,baja,baja,1,O'Higgins,De Aysén del General Carlos Ibáñez del Campo,E1
+11303,1,M12→P13,507,483,-24,-4.73,baja,baja,1,Tortel,De Aysén del General Carlos Ibáñez del Campo,E1
+11303,2,P13→M16,483,564,81,16.77,sube,sube,1,Tortel,De Aysén del General Carlos Ibáñez del Campo,E1
+11303,3,M16→P17,564,546,-18,-3.19,baja,baja,1,Tortel,De Aysén del General Carlos Ibáñez del Campo,E1
+11303,4,P17→M21,546,599,53,9.71,sube,sube,1,Tortel,De Aysén del General Carlos Ibáñez del Campo,E1
+11303,5,M21→P21,599,570,-29,-4.84,baja,baja,1,Tortel,De Aysén del General Carlos Ibáñez del Campo,E1
+11303,6,P21→M24,570,700,130,22.81,sube,sube,1,Tortel,De Aysén del General Carlos Ibáñez del Campo,E1
+11303,7,M24→P25,700,630,-70,-10.0,baja,baja,1,Tortel,De Aysén del General Carlos Ibáñez del Campo,E1
+12103,1,M12→P13,966,888,-78,-8.07,baja,baja,1,Río Verde,De Magallanes y de la Antártica Chilena,E1
+12103,2,P13→M16,888,898,10,1.13,sube,sube,1,Río Verde,De Magallanes y de la Antártica Chilena,E1
+12103,3,M16→P17,898,825,-73,-8.13,baja,baja,1,Río Verde,De Magallanes y de la Antártica Chilena,E1
+12103,4,P17→M21,825,883,58,7.03,sube,sube,1,Río Verde,De Magallanes y de la Antártica Chilena,E1
+12103,5,M21→P21,883,750,-133,-15.06,baja,baja,1,Río Verde,De Magallanes y de la Antártica Chilena,E1
+12103,6,P21→M24,750,718,-32,-4.27,baja,sube,0,Río Verde,De Magallanes y de la Antártica Chilena,E1
+12103,7,M24→P25,718,650,-68,-9.47,baja,baja,1,Río Verde,De Magallanes y de la Antártica Chilena,E1
+14102,1,M12→P13,5248,5195,-53,-1.01,baja,baja,1,Corral,De los Ríos,E1
+14102,2,P13→M16,5195,5441,246,4.74,sube,sube,1,Corral,De los Ríos,E1
+14102,3,M16→P17,5441,5397,-44,-0.81,baja,baja,1,Corral,De los Ríos,E1
+14102,4,P17→M21,5397,5565,168,3.11,sube,sube,1,Corral,De los Ríos,E1
+14102,5,M21→P21,5565,5546,-19,-0.34,baja,baja,1,Corral,De los Ríos,E1
+14102,6,P21→M24,5546,5635,89,1.6,sube,sube,1,Corral,De los Ríos,E1
+14102,7,M24→P25,5635,5644,9,0.16,sube,baja,0,Corral,De los Ríos,E1
+16104,1,M12→P13,11877,11868,-9,-0.08,baja,baja,1,El Carmen,De Ñuble,E3
+16104,2,P13→M16,11868,12072,204,1.72,sube,sube,1,El Carmen,De Ñuble,E3
+16104,3,M16→P17,12072,12165,93,0.77,sube,baja,0,El Carmen,De Ñuble,E3
+16104,4,P17→M21,12165,12500,335,2.75,sube,sube,1,El Carmen,De Ñuble,E3
+16104,5,M21→P21,12500,12469,-31,-0.25,baja,baja,1,El Carmen,De Ñuble,E3
+16104,6,P21→M24,12469,12717,248,1.99,sube,sube,1,El Carmen,De Ñuble,E3
+16104,7,M24→P25,12717,12666,-51,-0.4,baja,baja,1,El Carmen,De Ñuble,E3
+16202,1,M12→P13,5332,5212,-120,-2.25,baja,baja,1,Cobquecura,De Ñuble,E1
+16202,2,P13→M16,5212,5735,523,10.03,sube,sube,1,Cobquecura,De Ñuble,E1
+16202,3,M16→P17,5735,5647,-88,-1.53,baja,baja,1,Cobquecura,De Ñuble,E1
+16202,4,P17→M21,5647,5884,237,4.2,sube,sube,1,Cobquecura,De Ñuble,E1
+16202,5,M21→P21,5884,5904,20,0.34,sube,baja,0,Cobquecura,De Ñuble,E1
+16202,6,P21→M24,5904,6021,117,1.98,sube,sube,1,Cobquecura,De Ñuble,E1
+16202,7,M24→P25,6021,5851,-170,-2.82,baja,baja,1,Cobquecura,De Ñuble,E1
+16204,1,M12→P13,6052,5804,-248,-4.1,baja,baja,1,Ninhue,De Ñuble,E1
+16204,2,P13→M16,5804,6157,353,6.08,sube,sube,1,Ninhue,De Ñuble,E1
+16204,3,M16→P17,6157,6049,-108,-1.75,baja,baja,1,Ninhue,De Ñuble,E1
+16204,4,P17→M21,6049,6325,276,4.56,sube,sube,1,Ninhue,De Ñuble,E1
+16204,5,M21→P21,6325,6078,-247,-3.91,baja,baja,1,Ninhue,De Ñuble,E1
+16204,6,P21→M24,6078,5834,-244,-4.01,baja,sube,0,Ninhue,De Ñuble,E1
+16204,7,M24→P25,5834,5759,-75,-1.29,baja,baja,1,Ninhue,De Ñuble,E1
+16205,1,M12→P13,5848,5578,-270,-4.62,baja,baja,1,Portezuelo,De Ñuble,E1
+16205,2,P13→M16,5578,5878,300,5.38,sube,sube,1,Portezuelo,De Ñuble,E1
+16205,3,M16→P17,5878,5818,-60,-1.02,baja,baja,1,Portezuelo,De Ñuble,E1
+16205,4,P17→M21,5818,5845,27,0.46,sube,sube,1,Portezuelo,De Ñuble,E1
+16205,5,M21→P21,5845,5797,-48,-0.82,baja,baja,1,Portezuelo,De Ñuble,E1
+16205,6,P21→M24,5797,5998,201,3.47,sube,sube,1,Portezuelo,De Ñuble,E1
+16205,7,M24→P25,5998,5776,-222,-3.7,baja,baja,1,Portezuelo,De Ñuble,E1
+16207,1,M12→P13,5628,5500,-128,-2.27,baja,baja,1,Trehuaco,De Ñuble,E1
+16207,2,P13→M16,5500,6182,682,12.4,sube,sube,1,Trehuaco,De Ñuble,E1
+16207,3,M16→P17,6182,6098,-84,-1.36,baja,baja,1,Trehuaco,De Ñuble,E1
+16207,4,P17→M21,6098,6424,326,5.35,sube,sube,1,Trehuaco,De Ñuble,E1
+16207,5,M21→P21,6424,6241,-183,-2.85,baja,baja,1,Trehuaco,De Ñuble,E1
+16207,6,P21→M24,6241,5983,-258,-4.13,baja,sube,0,Trehuaco,De Ñuble,E1
+16207,7,M24→P25,5983,5919,-64,-1.07,baja,baja,1,Trehuaco,De Ñuble,E1

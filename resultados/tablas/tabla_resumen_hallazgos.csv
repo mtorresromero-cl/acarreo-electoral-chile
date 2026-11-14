@@ -1,0 +1,8 @@
+Indicador,Resultado observado,Dirección esperada H1,Consistente con H1,Nota
+ratio_exceso promedio (municipal vs presidencial),Municipal=-1.953 | Presidencial=-1.487,Municipal > Presidencial,No,Municipal tiene ratio_exceso más negativo — dirección opuesta a H1
+delta_tipo > 0 (más crec. municipal que presidencial),164/346 comunas (47%); E1=-0.13 | E6=0.12,Mayoría positiva; E1 >> E6,No,Solo 47% de comunas con delta_tipo>0; gradiente E1<E6 (invertido)
+Mann-Whitney E1: ratio_exceso municipal > presidencial,p=0.713,p < 0.05,No,No significativo en ningún estrato (todos p > 0.40)
+Correlación Spearman log(padrón) vs ratio_exceso,Municipal ρ=-0.254*** | Presidencial ρ=-0.270***,Negativa y más fuerte en municipales,Parcialmente,Ambas correlaciones son negativas y similares — no hay diferencial entre tipos
+Coeficiente β₁ (dummy_municipal) — modelo panel FE,-0.279***,β₁ > 0,No,Negativo y significativo — el panel contradice H1 directamente
+"Coeficientes βE1, βE2, βE3 (interacciones estrato×municipal)",Negativos; no significativos,βE1 > βE2 > βE3 > 0,No,Todas las interacciones van en dirección contraria a H1
+Kruskal-Wallis entre estratos en años municipales,Significativo (p < 0.05),Significativo,Sí (pero no diagnóstico),"Las comunas difieren entre sí en municipales, pero eso no prueba H1 — también difieren en presidenciales"

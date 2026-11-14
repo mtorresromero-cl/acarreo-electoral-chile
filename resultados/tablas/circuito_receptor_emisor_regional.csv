@@ -1,0 +1,17 @@
+region,n_rec,n_emi,correlacion_spearman,p_valor,interpretacion
+De Magallanes y de la Antártica Chilena,6,1,0.036,0.939,Sin correlación inversa
+De Arica y Parinacota,3,1,0.107,0.819,Sin correlación inversa
+Metropolitana de Santiago,8,32,0.179,0.702,Sin correlación inversa
+De Atacama,3,1,0.321,0.482,Sin correlación inversa
+De Antofagasta,2,2,0.393,0.383,Sin correlación inversa
+De los Lagos,14,2,0.429,0.337,Sin correlación inversa
+De Aysén del General Carlos Ibáñez del Campo,5,1,0.5,0.253,Sin correlación inversa
+Del Libertador General Bernardo O'Higgins,6,2,0.5,0.253,Sin correlación inversa
+Del Maule,7,3,0.536,0.215,Sin correlación inversa
+De Valparaíso,3,8,0.643,0.119,Sin correlación inversa
+De los Ríos,3,1,0.643,0.119,Sin correlación inversa
+Del Biobío,5,7,0.643,0.119,Sin correlación inversa
+De la Araucanía,13,2,0.679,0.094,Sin correlación inversa
+De Ñuble,8,1,0.679,0.094,Sin correlación inversa
+De Coquimbo,4,3,0.714,0.071,Sin correlación inversa
+De Tarapacá,5,1,0.75,0.052,Sin correlación inversa

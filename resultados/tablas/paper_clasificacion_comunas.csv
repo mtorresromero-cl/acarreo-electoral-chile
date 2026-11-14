@@ -1,0 +1,347 @@
+codigo_comuna,nombre_comuna,region,padron_2025,estrato_paper,aciertos,score_acarreo,p_valor_binomial,amplitud_ciclo_promedio,par_fallado,delta_pct_par_fallado,categoria_sospecha,categoria_paper,aciertos_sin_p3,categoria_6pares,CLASIFICACION
+1405,Pica,De Tarapacá,6220,E3,7,1.0,0.0078,6.67,,,Patrón confirmado,Evidencia estadística sólida,6,Confirmado (6p),Rural
+4104,La Higuera,De Coquimbo,4844,E2,7,1.0,0.0078,4.75,,,Patrón confirmado,Evidencia estadística sólida,6,Confirmado (6p),Rural
+7107,Pencahue,Del Maule,10244,E3,7,1.0,0.0078,2.67,,,Patrón confirmado,Evidencia estadística sólida,6,Confirmado (6p),Rural
+7202,Chanco,Del Maule,9203,E3,7,1.0,0.0078,1.3,,,Amplitud insuficiente,"Evidencia estadística sólida, oscilación moderada",6,Amplitud insuf.,Rural
+8308,Quilaco,Del Biobío,4551,E2,7,1.0,0.0078,2.03,,,Patrón confirmado,Evidencia estadística sólida,6,Confirmado (6p),Rural
+10103,Cochamó,De los Lagos,4654,E2,7,1.0,0.0078,2.5,,,Patrón confirmado,Evidencia estadística sólida,6,Confirmado (6p),Rural
+11102,Lago Verde,De Aysén del General Carlos Ibáñez del Campo,1141,E1,7,1.0,0.0078,9.84,,,Patrón confirmado,Evidencia estadística sólida,6,Confirmado (6p),Rural
+11302,O'Higgins,De Aysén del General Carlos Ibáñez del Campo,794,E1,7,1.0,0.0078,8.56,,,Patrón confirmado,Evidencia estadística sólida,6,Confirmado (6p),Rural
+11303,Tortel,De Aysén del General Carlos Ibáñez del Campo,630,E1,7,1.0,0.0078,10.29,,,Patrón confirmado,Evidencia estadística sólida,6,Confirmado (6p),Rural
+16205,Portezuelo,De Ñuble,5776,E3,7,1.0,0.0078,2.78,,,Patrón confirmado,Evidencia estadística sólida,6,Confirmado (6p),Rural
+1402,Camiña,De Tarapacá,2390,E2,6,0.8571,0.0625,8.51,4.0,-0.64,Sospecha moderada,"Evidencia estadística relevante, fallo demográfico específico",5,Probable (6p),Rural
+1403,Colchane,De Tarapacá,2030,E2,6,0.8571,0.0625,16.25,6.0,-14.7,Patrón con disrupción,Evidencia estadística relevante con interrupción externa,5,Probable (6p),Rural
+1404,Huara,De Tarapacá,3701,E2,6,0.8571,0.0625,11.97,6.0,-54.23,Patrón con disrupción,Evidencia estadística relevante con interrupción externa,5,Probable (6p),Rural
+3302,Alto del Carmen,De Atacama,4863,E2,6,0.8571,0.0625,3.17,6.0,-3.69,Patrón con disrupción,Evidencia estadística relevante con interrupción externa,5,Probable (6p),Rural
+4103,Andacollo,De Coquimbo,11278,E3,6,0.8571,0.0625,0.59,3.0,0.25,Patrón probable,Evidencia estadística relevante,6,Amplitud insuf.,Rural
+5404,Petorca,De Valparaíso,9445,E3,6,0.8571,0.0625,1.02,3.0,0.55,Patrón probable,Evidencia estadística relevante,6,Amplitud insuf.,Rural
+6202,La Estrella,Del Libertador General Bernardo O'Higgins,4267,E2,6,0.8571,0.0625,5.73,5.0,1.63,Sospecha moderada,"Evidencia estadística relevante, fallo demográfico específico",5,Probable (6p),Rural
+6206,Paredones,Del Libertador General Bernardo O'Higgins,7382,E3,6,0.8571,0.0625,3.55,3.0,0.09,Patrón probable,Evidencia estadística relevante,6,Confirmado (6p),Rural
+6309,Pumanque,Del Libertador General Bernardo O'Higgins,4490,E2,6,0.8571,0.0625,4.95,7.0,0.2,Patrón probable,Evidencia estadística relevante,5,Probable (6p),Rural
+7303,Licantén,Del Maule,6956,E3,6,0.8571,0.0625,1.45,5.0,0.5,Patrón probable,Evidencia estadística relevante,5,Probable (6p),Rural
+7309,Vichuquén,Del Maule,4923,E2,6,0.8571,0.0625,4.65,6.0,-4.05,Patrón con disrupción,Evidencia estadística relevante con interrupción externa,5,Probable (6p),Rural
+8302,Antuco,Del Biobío,4665,E2,6,0.8571,0.0625,2.16,3.0,1.42,Patrón probable,Evidencia estadística relevante,6,Confirmado (6p),Rural
+9113,Perquenco,De la Araucanía,7066,E3,6,0.8571,0.0625,1.97,3.0,0.5,Patrón probable,Evidencia estadística relevante,6,Confirmado (6p),Rural
+9209,Renaico,De la Araucanía,9962,E3,6,0.8571,0.0625,2.25,3.0,1.28,Patrón probable,Evidencia estadística relevante,6,Confirmado (6p),Mixta
+10104,Fresia,De los Lagos,12552,E3,6,0.8571,0.0625,1.22,3.0,1.42,Patrón probable,Evidencia estadística relevante,6,Amplitud insuf.,Rural
+10207,Queilén,De los Lagos,5980,E3,6,0.8571,0.0625,2.86,6.0,-1.81,Patrón con disrupción,Evidencia estadística relevante con interrupción externa,5,Probable (6p),Rural
+10209,Quemchi,De los Lagos,8903,E3,6,0.8571,0.0625,1.63,3.0,0.49,Patrón probable,Evidencia estadística relevante,6,Confirmado (6p),Rural
+10307,San Pablo,De los Lagos,10148,E3,6,0.8571,0.0625,1.57,3.0,0.24,Patrón probable,Evidencia estadística relevante,6,Confirmado (6p),Rural
+11203,Guaitecas,De Aysén del General Carlos Ibáñez del Campo,1539,E1,6,0.8571,0.0625,6.17,6.0,-8.2,Patrón con disrupción,Evidencia estadística relevante con interrupción externa,5,Probable (6p),Rural
+12103,Río Verde,De Magallanes y de la Antártica Chilena,650,E1,6,0.8571,0.0625,7.59,6.0,-4.27,Patrón con disrupción,Evidencia estadística relevante con interrupción externa,5,Probable (6p),Rural
+12302,Primavera,De Magallanes y de la Antártica Chilena,985,E1,6,0.8571,0.0625,9.95,4.0,-5.3,Sospecha moderada,"Evidencia estadística relevante, fallo demográfico específico",5,Probable (6p),Rural
+12303,Timaukel,De Magallanes y de la Antártica Chilena,732,E1,6,0.8571,0.0625,20.31,4.0,-18.07,Sospecha moderada,"Evidencia estadística relevante, fallo demográfico específico",5,Probable (6p),Rural
+14102,Corral,De los Ríos,5644,E3,6,0.8571,0.0625,1.68,7.0,0.16,Patrón probable,Evidencia estadística relevante,5,Probable (6p),Rural
+16104,El Carmen,De Ñuble,12666,E3,6,0.8571,0.0625,1.14,3.0,0.77,Patrón probable,Evidencia estadística relevante,6,Amplitud insuf.,Rural
+16202,Cobquecura,De Ñuble,5851,E3,6,0.8571,0.0625,3.31,5.0,0.34,Patrón probable,Evidencia estadística relevante,5,Probable (6p),Rural
+16204,Ninhue,De Ñuble,5759,E3,6,0.8571,0.0625,3.67,6.0,-4.01,Patrón con disrupción,Evidencia estadística relevante con interrupción externa,5,Probable (6p),Rural
+16207,Trehuaco,De Ñuble,5919,E3,6,0.8571,0.0625,4.2,6.0,-4.13,Patrón con disrupción,Evidencia estadística relevante con interrupción externa,5,Probable (6p),Rural
+1401,Pozo Almonte,De Tarapacá,12727,E3,5,0.7143,0.2266,3.28,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+2103,Sierra Gorda,De Antofagasta,1530,E1,5,0.7143,0.2266,20.12,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Rural
+2202,Ollagüe,De Antofagasta,1199,E1,5,0.7143,0.2266,14.5,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Rural
+3103,Tierra Amarilla,De Atacama,12480,E3,5,0.7143,0.2266,3.16,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Rural
+3201,Chañaral,De Atacama,11346,E3,5,0.7143,0.2266,1.4,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+4105,Paihuano,De Coquimbo,5213,E3,5,0.7143,0.2266,3.19,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+4305,Río Hurtado,De Coquimbo,4709,E2,5,0.7143,0.2266,1.76,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+5104,Juan Fernández,De Valparaíso,910,E1,5,0.7143,0.2266,5.46,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Rural
+5704,Panquehue,De Valparaíso,7007,E3,5,0.7143,0.2266,2.6,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+6205,Navidad,Del Libertador General Bernardo O'Higgins,8287,E3,5,0.7143,0.2266,7.15,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+6304,Lolol,Del Libertador General Bernardo O'Higgins,7311,E3,5,0.7143,0.2266,1.97,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+6308,Placilla,Del Libertador General Bernardo O'Higgins,8749,E3,5,0.7143,0.2266,2.65,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Rural
+7104,Empedrado,Del Maule,4238,E2,5,0.7143,0.2266,2.76,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+7106,Pelarco,Del Maule,9740,E3,5,0.7143,0.2266,3.87,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+7203,Pelluhue,Del Maule,8338,E3,5,0.7143,0.2266,4.91,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Rural
+8309,Quilleco,Del Biobío,9575,E3,5,0.7143,0.2266,1.37,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+8310,San Rosendo,Del Biobío,4225,E2,5,0.7143,0.2266,2.55,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Rural
+8314,Alto Biobío,Del Biobío,5679,E3,5,0.7143,0.2266,2.82,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Rural
+9102,Carahue,De la Araucanía,24023,E4,5,0.7143,0.2266,1.03,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+9104,Curarrehue,De la Araucanía,9000,E3,5,0.7143,0.2266,2.58,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+9106,Galvarino,De la Araucanía,12098,E3,5,0.7143,0.2266,1.14,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+9110,Melipeuco,De la Araucanía,8038,E3,5,0.7143,0.2266,2.6,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+9116,Saavedra,De la Araucanía,13126,E3,5,0.7143,0.2266,0.95,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+9117,Teodoro Schmidt,De la Araucanía,14568,E3,5,0.7143,0.2266,1.32,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Rural
+9118,Toltén,De la Araucanía,10415,E3,5,0.7143,0.2266,0.94,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+9121,Cholchol,De la Araucanía,12257,E3,5,0.7143,0.2266,4.65,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+9204,Ercilla,De la Araucanía,7922,E3,5,0.7143,0.2266,1.3,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+9206,Los Sauces,De la Araucanía,7183,E3,5,0.7143,0.2266,1.6,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+9207,Lumaco,De la Araucanía,8743,E3,5,0.7143,0.2266,1.57,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+10108,Maullín,De los Lagos,15031,E4,5,0.7143,0.2266,1.0,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+10204,Curaco de Vélez,De los Lagos,3750,E2,5,0.7143,0.2266,2.43,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Rural
+10206,Puqueldón,De los Lagos,4298,E2,5,0.7143,0.2266,1.54,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+10210,Quinchao,De los Lagos,8650,E3,5,0.7143,0.2266,1.92,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+10302,Puerto Octay,De los Lagos,9166,E3,5,0.7143,0.2266,1.37,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+10306,San Juan de la Costa,De los Lagos,8406,E3,5,0.7143,0.2266,2.05,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+10401,Chaitén,De los Lagos,4792,E2,5,0.7143,0.2266,2.15,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Rural
+10403,Hualaihué,De los Lagos,9363,E3,5,0.7143,0.2266,2.88,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+10404,Palena,De los Lagos,2248,E2,5,0.7143,0.2266,2.17,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Rural
+11402,Río Ibáñez,De Aysén del General Carlos Ibáñez del Campo,3073,E2,5,0.7143,0.2266,3.35,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+12102,Laguna Blanca,De Magallanes y de la Antártica Chilena,709,E1,5,0.7143,0.2266,7.61,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Rural
+12201,Cabo de Hornos,De Magallanes y de la Antártica Chilena,1682,E1,5,0.7143,0.2266,5.15,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Rural
+12402,Torres del Paine,De Magallanes y de la Antártica Chilena,1227,E1,5,0.7143,0.2266,10.44,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Rural
+13104,Conchalí,Metropolitana de Santiago,110833,E5,5,0.7143,0.2266,1.57,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Urbana
+13106,Estación Central,Metropolitana de Santiago,131570,E5,5,0.7143,0.2266,1.24,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Urbana
+13113,La Reina,Metropolitana de Santiago,89219,E5,5,0.7143,0.2266,1.21,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Urbana
+13116,Lo Espejo,Metropolitana de Santiago,81949,E5,5,0.7143,0.2266,2.07,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Urbana
+13118,Macul,Metropolitana de Santiago,102101,E5,5,0.7143,0.2266,0.99,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Urbana
+13121,Pedro Aguirre Cerda,Metropolitana de Santiago,86372,E5,5,0.7143,0.2266,1.62,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Urbana
+13127,Recoleta,Metropolitana de Santiago,135935,E5,5,0.7143,0.2266,2.93,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Urbana
+13502,Alhué,Metropolitana de Santiago,6704,E3,5,0.7143,0.2266,4.37,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Rural
+14105,Máfil,De los Ríos,7697,E3,5,0.7143,0.2266,2.35,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Mixta
+14201,La Unión,De los Ríos,36133,E4,5,0.7143,0.2266,0.78,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+15102,Camarones,De Arica y Parinacota,2063,E2,5,0.7143,0.2266,16.87,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Rural
+15201,Putre,De Arica y Parinacota,3626,E2,5,0.7143,0.2266,9.79,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Rural
+15202,General Lagos,De Arica y Parinacota,1338,E1,5,0.7143,0.2266,11.96,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Rural
+16105,Pemuco,De Ñuble,8432,E3,5,0.7143,0.2266,1.92,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+16206,Ránquil,De Ñuble,6042,E3,5,0.7143,0.2266,1.59,,,Sospecha moderada,Evidencia estadística moderada,4,Sospecha moderada,Rural
+16304,San Fabián,De Ñuble,5487,E3,5,0.7143,0.2266,3.4,,,Sospecha moderada,Evidencia estadística moderada,5,Probable (6p),Rural
+2104,Taltal,De Antofagasta,10294,E3,4,0.5714,0.5,1.56,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+2201,Calama,De Antofagasta,134149,E5,4,0.5714,0.5,2.18,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Urbana
+2301,Tocopilla,De Antofagasta,21437,E4,4,0.5714,0.5,1.2,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+2302,María Elena,De Antofagasta,5031,E3,4,0.5714,0.5,4.89,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+3202,Diego de Almagro,De Atacama,11361,E3,4,0.5714,0.5,3.54,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+4202,Canela,De Coquimbo,9461,E3,4,0.5714,0.5,1.74,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+4302,Combarbalá,De Coquimbo,12338,E3,4,0.5714,0.5,0.84,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+4304,Punitaqui,De Coquimbo,11243,E3,4,0.5714,0.5,2.19,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+5101,Valparaíso,De Valparaíso,281359,E6,4,0.5714,0.5,0.87,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Urbana
+5301,Los Andes,De Valparaíso,56791,E5,4,0.5714,0.5,1.39,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Urbana
+5403,Papudo,De Valparaíso,7407,E3,4,0.5714,0.5,6.3,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+5405,Zapallar,De Valparaíso,10383,E3,4,0.5714,0.5,6.35,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+5502,Calera,De Valparaíso,45291,E4,4,0.5714,0.5,1.08,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Urbana
+5603,Cartagena,De Valparaíso,22114,E4,4,0.5714,0.5,4.62,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Mixta
+5605,El Tabo,De Valparaíso,16749,E4,4,0.5714,0.5,11.0,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Mixta
+5606,Santo Domingo,De Valparaíso,13725,E3,4,0.5714,0.5,4.52,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+5702,Catemu,De Valparaíso,12551,E3,4,0.5714,0.5,1.54,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+6102,Codegua,Del Libertador General Bernardo O'Higgins,12229,E3,4,0.5714,0.5,2.8,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Mixta
+6103,Coinco,Del Libertador General Bernardo O'Higgins,7687,E3,4,0.5714,0.5,2.59,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+6111,Olivar,Del Libertador General Bernardo O'Higgins,13264,E3,4,0.5714,0.5,2.59,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Mixta
+6114,Quinta de Tilcoco,Del Libertador General Bernardo O'Higgins,12941,E3,4,0.5714,0.5,1.76,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Mixta
+6203,Litueche,Del Libertador General Bernardo O'Higgins,8236,E3,4,0.5714,0.5,6.32,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+6204,Marchigüe,Del Libertador General Bernardo O'Higgins,8207,E3,4,0.5714,0.5,3.7,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+6302,Chépica,Del Libertador General Bernardo O'Higgins,14253,E3,4,0.5714,0.5,1.39,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Mixta
+7103,Curepto,Del Maule,10060,E3,4,0.5714,0.5,0.86,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+7108,Río Claro,Del Maule,13112,E3,4,0.5714,0.5,3.37,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+7110,San Rafael,Del Maule,9767,E3,4,0.5714,0.5,4.31,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+7407,Villa Alegre,Del Maule,15260,E4,4,0.5714,0.5,2.89,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Mixta
+8101,Concepción,Del Biobío,203012,E6,4,0.5714,0.5,0.55,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Urbana
+8104,Florida,Del Biobío,11410,E3,4,0.5714,0.5,2.01,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+8106,Lota,Del Biobío,44772,E4,4,0.5714,0.5,1.1,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Mixta
+8107,Penco,Del Biobío,43070,E4,4,0.5714,0.5,1.18,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Mixta
+8109,Santa Juana,Del Biobío,13608,E3,4,0.5714,0.5,2.09,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Mixta
+8112,Hualpén,Del Biobío,77851,E5,4,0.5714,0.5,0.92,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Urbana
+8204,Contulmo,Del Biobío,6052,E3,4,0.5714,0.5,1.66,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+8207,Tirúa,Del Biobío,9267,E3,4,0.5714,0.5,1.75,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+8305,Mulchén,Del Biobío,26528,E4,4,0.5714,0.5,1.0,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Mixta
+8307,Negrete,Del Biobío,9764,E3,4,0.5714,0.5,2.55,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+9103,Cunco,De la Araucanía,20682,E4,4,0.5714,0.5,1.34,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+9107,Gorbea,De la Araucanía,15467,E4,4,0.5714,0.5,0.7,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+9201,Angol,De la Araucanía,47468,E4,4,0.5714,0.5,1.14,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Urbana
+9203,Curacautín,De la Araucanía,20945,E4,4,0.5714,0.5,0.74,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Mixta
+9205,Lonquimay,De la Araucanía,12033,E3,4,0.5714,0.5,1.58,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+9210,Traiguén,De la Araucanía,17859,E4,4,0.5714,0.5,1.0,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Mixta
+10303,Purranque,De los Lagos,19642,E4,4,0.5714,0.5,0.73,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+10304,Puyehue,De los Lagos,12252,E3,4,0.5714,0.5,2.08,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+10305,Río Negro,De los Lagos,13214,E3,4,0.5714,0.5,1.08,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+11202,Cisnes,De Aysén del General Carlos Ibáñez del Campo,4838,E2,4,0.5714,0.5,2.69,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+11401,Chile Chico,De Aysén del General Carlos Ibáñez del Campo,6284,E3,4,0.5714,0.5,1.31,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+12104,San Gregorio,De Magallanes y de la Antártica Chilena,620,E1,4,0.5714,0.5,14.26,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+12401,Natales,De Magallanes y de la Antártica Chilena,24339,E4,4,0.5714,0.5,2.43,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+13101,Santiago,Metropolitana de Santiago,386974,E6,4,0.5714,0.5,5.62,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Urbana
+13103,Cerro Navia,Metropolitana de Santiago,108479,E5,4,0.5714,0.5,1.09,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13109,La Cisterna,Metropolitana de Santiago,82661,E5,4,0.5714,0.5,0.94,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13111,La Granja,Metropolitana de Santiago,97201,E5,4,0.5714,0.5,1.52,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13117,Lo Prado,Metropolitana de Santiago,82091,E5,4,0.5714,0.5,1.72,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13126,Quinta Normal,Metropolitana de Santiago,103398,E5,4,0.5714,0.5,1.06,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Urbana
+13129,San Joaquín,Metropolitana de Santiago,80166,E5,4,0.5714,0.5,1.05,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13131,San Ramón,Metropolitana de Santiago,74189,E5,4,0.5714,0.5,1.71,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13403,Calera de Tango,Metropolitana de Santiago,22813,E4,4,0.5714,0.5,3.03,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Mixta
+13505,San Pedro,Metropolitana de Santiago,9437,E3,4,0.5714,0.5,3.77,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+14202,Futrono,De los Ríos,15548,E4,4,0.5714,0.5,2.47,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+14203,Lago Ranco,De los Ríos,10815,E3,4,0.5714,0.5,3.27,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+16106,Pinto,De Ñuble,12566,E3,4,0.5714,0.5,2.69,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+16107,Quillón,De Ñuble,17622,E4,4,0.5714,0.5,3.27,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Mixta
+16108,San Ignacio,De Ñuble,15575,E4,4,0.5714,0.5,2.19,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+16203,Coelemu,De Ñuble,15073,E4,4,0.5714,0.5,1.09,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+16302,Coihueco,De Ñuble,24580,E4,4,0.5714,0.5,3.13,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+16303,Ñiquén,De Ñuble,11649,E3,4,0.5714,0.5,2.49,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+16305,San Nicolás,De Ñuble,13501,E3,4,0.5714,0.5,5.15,,,Sin patrón,Sin evidencia estadística,4,Sospecha moderada,Rural
+1101,Iquique,De Tarapacá,166841,E6,3,0.4286,0.7734,2.22,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+1107,Alto Hospicio,De Tarapacá,72210,E5,3,0.4286,0.7734,9.28,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+2101,Antofagasta,De Antofagasta,307083,E6,3,0.4286,0.7734,3.65,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+2102,Mejillones,De Antofagasta,10906,E3,3,0.4286,0.7734,3.82,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+2203,San Pedro de Atacama,De Antofagasta,8433,E3,3,0.4286,0.7734,7.5,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+3101,Copiapó,De Atacama,129887,E5,3,0.4286,0.7734,2.59,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+3102,Caldera,De Atacama,16526,E4,3,0.4286,0.7734,3.97,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+3301,Vallenar,De Atacama,46527,E4,3,0.4286,0.7734,1.28,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+3303,Freirina,De Atacama,6479,E3,3,0.4286,0.7734,2.67,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+3304,Huasco,De Atacama,8802,E3,3,0.4286,0.7734,2.18,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+4101,La Serena,De Coquimbo,201924,E6,3,0.4286,0.7734,5.03,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+4102,Coquimbo,De Coquimbo,193715,E6,3,0.4286,0.7734,4.92,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+4106,Vicuña,De Coquimbo,25052,E4,3,0.4286,0.7734,3.04,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+4201,Illapel,De Coquimbo,28376,E4,3,0.4286,0.7734,1.34,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+4203,Los Vilos,De Coquimbo,19700,E4,3,0.4286,0.7734,2.66,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+4204,Salamanca,De Coquimbo,24680,E4,3,0.4286,0.7734,2.52,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+4301,Ovalle,De Coquimbo,96432,E5,3,0.4286,0.7734,2.32,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+5102,Casablanca,De Valparaíso,25153,E4,3,0.4286,0.7734,3.55,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+5103,Concón,De Valparaíso,47726,E4,3,0.4286,0.7734,6.62,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+5105,Puchuncaví,De Valparaíso,20628,E4,3,0.4286,0.7734,7.52,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+5107,Quintero,De Valparaíso,28595,E4,3,0.4286,0.7734,4.79,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+5109,Viña del Mar,De Valparaíso,310385,E6,3,0.4286,0.7734,1.17,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+5201,Isla de Pascua,De Valparaíso,7007,E3,3,0.4286,0.7734,6.1,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+5302,Calle Larga,De Valparaíso,12498,E3,3,0.4286,0.7734,3.18,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+5303,Rinconada,De Valparaíso,10538,E3,3,0.4286,0.7734,4.34,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+5304,San Esteban,De Valparaíso,16508,E4,3,0.4286,0.7734,3.22,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+5401,La Ligua,De Valparaíso,32812,E4,3,0.4286,0.7734,2.54,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+5402,Cabildo,De Valparaíso,18088,E4,3,0.4286,0.7734,0.78,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+5501,Quillota,De Valparaíso,80197,E5,3,0.4286,0.7734,2.29,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+5503,Hijuelas,De Valparaíso,16596,E4,3,0.4286,0.7734,2.36,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+5504,La Cruz,De Valparaíso,18775,E4,3,0.4286,0.7734,6.71,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+5506,Nogales,De Valparaíso,20128,E4,3,0.4286,0.7734,1.25,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+5601,San Antonio,De Valparaíso,81269,E5,3,0.4286,0.7734,1.31,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+5602,Algarrobo,De Valparaíso,17787,E4,3,0.4286,0.7734,7.63,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+5604,El Quisco,De Valparaíso,17950,E4,3,0.4286,0.7734,8.49,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+5701,San Felipe,De Valparaíso,61965,E5,3,0.4286,0.7734,1.68,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+5703,Llay-Llay,De Valparaíso,21764,E4,3,0.4286,0.7734,1.59,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+5705,Putaendo,De Valparaíso,14533,E3,3,0.4286,0.7734,1.98,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+5706,Santa María,De Valparaíso,12887,E3,3,0.4286,0.7734,2.15,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+5801,Quilpué,De Valparaíso,143005,E5,3,0.4286,0.7734,2.8,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+5802,Limache,De Valparaíso,44159,E4,3,0.4286,0.7734,3.61,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+5803,Olmué,De Valparaíso,17814,E4,3,0.4286,0.7734,3.74,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+5804,Villa Alemana,De Valparaíso,111244,E5,3,0.4286,0.7734,4.31,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+6101,Rancagua,Del Libertador General Bernardo O'Higgins,203495,E6,3,0.4286,0.7734,1.95,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+6104,Coltauco,Del Libertador General Bernardo O'Higgins,17851,E4,3,0.4286,0.7734,3.46,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+6105,Doñihue,Del Libertador General Bernardo O'Higgins,19620,E4,3,0.4286,0.7734,2.37,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+6106,Graneros,Del Libertador General Bernardo O'Higgins,28716,E4,3,0.4286,0.7734,2.54,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+6107,Las Cabras,Del Libertador General Bernardo O'Higgins,23280,E4,3,0.4286,0.7734,3.69,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+6108,Machalí,Del Libertador General Bernardo O'Higgins,44424,E4,3,0.4286,0.7734,7.06,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+6109,Malloa,Del Libertador General Bernardo O'Higgins,12869,E3,3,0.4286,0.7734,1.59,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+6110,Mostazal,Del Libertador General Bernardo O'Higgins,23003,E4,3,0.4286,0.7734,3.27,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+6112,Peumo,Del Libertador General Bernardo O'Higgins,13118,E3,3,0.4286,0.7734,1.37,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+6113,Pichidegua,Del Libertador General Bernardo O'Higgins,17985,E4,3,0.4286,0.7734,2.29,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+6115,Rengo,Del Libertador General Bernardo O'Higgins,52589,E5,3,0.4286,0.7734,2.65,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+6116,Requínoa,Del Libertador General Bernardo O'Higgins,24979,E4,3,0.4286,0.7734,3.12,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+6117,San Vicente,Del Libertador General Bernardo O'Higgins,42929,E4,3,0.4286,0.7734,2.48,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+6201,Pichilemu,Del Libertador General Bernardo O'Higgins,19437,E4,3,0.4286,0.7734,7.43,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+6301,San Fernando,Del Libertador General Bernardo O'Higgins,65341,E5,3,0.4286,0.7734,1.97,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+6303,Chimbarongo,Del Libertador General Bernardo O'Higgins,31991,E4,3,0.4286,0.7734,2.22,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+6305,Nancagua,Del Libertador General Bernardo O'Higgins,16010,E4,3,0.4286,0.7734,1.85,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+6306,Palmilla,Del Libertador General Bernardo O'Higgins,11197,E3,3,0.4286,0.7734,1.98,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+6307,Peralillo,Del Libertador General Bernardo O'Higgins,10896,E3,3,0.4286,0.7734,2.21,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+6310,Santa Cruz,Del Libertador General Bernardo O'Higgins,33711,E4,3,0.4286,0.7734,2.49,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+7101,Talca,Del Maule,192021,E6,3,0.4286,0.7734,2.31,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+7102,Constitución,Del Maule,40537,E4,3,0.4286,0.7734,1.31,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+7105,Maule,Del Maule,31887,E4,3,0.4286,0.7734,9.63,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+7109,San Clemente,Del Maule,40456,E4,3,0.4286,0.7734,2.71,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+7201,Cauquenes,Del Maule,38309,E4,3,0.4286,0.7734,0.76,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+7301,Curicó,Del Maule,128583,E5,3,0.4286,0.7734,3.02,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+7302,Hualañé,Del Maule,10118,E3,3,0.4286,0.7734,1.9,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+7304,Molina,Del Maule,42127,E4,3,0.4286,0.7734,2.25,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+7305,Rauco,Del Maule,10641,E3,3,0.4286,0.7734,2.24,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+7306,Romeral,Del Maule,15066,E4,3,0.4286,0.7734,2.7,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+7307,Sagrada Familia,Del Maule,16967,E4,3,0.4286,0.7734,2.06,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+7308,Teno,Del Maule,27042,E4,3,0.4286,0.7734,2.84,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+7401,Linares,Del Maule,85600,E5,3,0.4286,0.7734,1.96,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+7402,Colbún,Del Maule,20665,E4,3,0.4286,0.7734,3.74,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+7403,Longaví,Del Maule,29868,E4,3,0.4286,0.7734,2.84,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+7404,Parral,Del Maule,39371,E4,3,0.4286,0.7734,1.62,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+7405,Retiro,Del Maule,19471,E4,3,0.4286,0.7734,3.42,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+7406,San Javier,Del Maule,42473,E4,3,0.4286,0.7734,2.62,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+7408,Yerbas Buenas,Del Maule,17183,E4,3,0.4286,0.7734,3.6,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+8102,Coronel,Del Biobío,95341,E5,3,0.4286,0.7734,2.36,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+8103,Chiguayante,Del Biobío,70270,E5,3,0.4286,0.7734,2.51,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+8105,Hualqui,Del Biobío,22015,E4,3,0.4286,0.7734,2.78,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+8108,San Pedro de la Paz,Del Biobío,103211,E5,3,0.4286,0.7734,5.83,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+8111,Tomé,Del Biobío,51007,E5,3,0.4286,0.7734,1.12,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+8201,Lebu,Del Biobío,22245,E4,3,0.4286,0.7734,1.1,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+8202,Arauco,Del Biobío,32268,E4,3,0.4286,0.7734,1.84,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+8203,Cañete,Del Biobío,30450,E4,3,0.4286,0.7734,1.67,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+8205,Curanilahue,Del Biobío,29521,E4,3,0.4286,0.7734,1.22,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+8206,Los Álamos,Del Biobío,19431,E4,3,0.4286,0.7734,2.57,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+8301,Los Ángeles,Del Biobío,177729,E6,3,0.4286,0.7734,3.25,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+8303,Cabrero,Del Biobío,27253,E4,3,0.4286,0.7734,2.78,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+8306,Nacimiento,Del Biobío,24300,E4,3,0.4286,0.7734,1.25,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+8311,Santa Bárbara,Del Biobío,13547,E3,3,0.4286,0.7734,1.24,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+8312,Tucapel,Del Biobío,14103,E3,3,0.4286,0.7734,2.4,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+8313,Yumbel,Del Biobío,21379,E4,3,0.4286,0.7734,1.57,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+9101,Temuco,De la Araucanía,249546,E6,3,0.4286,0.7734,2.18,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+9105,Freire,De la Araucanía,23680,E4,3,0.4286,0.7734,1.37,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+9108,Lautaro,De la Araucanía,36754,E4,3,0.4286,0.7734,2.71,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+9109,Loncoche,De la Araucanía,24363,E4,3,0.4286,0.7734,1.75,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+9111,Nueva Imperial,De la Araucanía,31795,E4,3,0.4286,0.7734,1.46,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+9112,Padre Las Casas,De la Araucanía,64453,E5,3,0.4286,0.7734,3.6,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+9114,Pitrufquén,De la Araucanía,24794,E4,3,0.4286,0.7734,2.54,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+9115,Pucón,De la Araucanía,34159,E4,3,0.4286,0.7734,6.31,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+9119,Vilcún,De la Araucanía,26619,E4,3,0.4286,0.7734,2.92,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+9120,Villarrica,De la Araucanía,64065,E5,3,0.4286,0.7734,4.71,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+9208,Purén,De la Araucanía,11870,E3,3,0.4286,0.7734,1.15,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+9211,Victoria,De la Araucanía,32190,E4,3,0.4286,0.7734,0.94,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+10101,Puerto Montt,De los Lagos,213552,E6,3,0.4286,0.7734,4.43,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+10102,Calbuco,De los Lagos,33733,E4,3,0.4286,0.7734,2.13,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+10105,Frutillar,De los Lagos,20168,E4,3,0.4286,0.7734,5.74,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+10106,Los Muermos,De los Lagos,16980,E4,3,0.4286,0.7734,1.81,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+10107,Llanquihue,De los Lagos,16969,E4,3,0.4286,0.7734,2.45,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+10109,Puerto Varas,De los Lagos,49070,E4,3,0.4286,0.7734,5.64,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+10201,Castro,De los Lagos,43321,E4,3,0.4286,0.7734,2.77,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+10203,Chonchi,De los Lagos,14251,E3,3,0.4286,0.7734,2.93,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+10205,Dalcahue,De los Lagos,14163,E3,3,0.4286,0.7734,4.24,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+10208,Quellón,De los Lagos,24898,E4,3,0.4286,0.7734,3.24,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+10301,Osorno,De los Lagos,146241,E5,3,0.4286,0.7734,1.28,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+10402,Futaleufú,De los Lagos,3979,E2,3,0.4286,0.7734,2.31,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+11101,Coyhaique,De Aysén del General Carlos Ibáñez del Campo,54921,E5,3,0.4286,0.7734,1.4,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+11201,Aysén,De Aysén del General Carlos Ibáñez del Campo,22894,E4,3,0.4286,0.7734,1.52,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+11301,Cochrane,De Aysén del General Carlos Ibáñez del Campo,3461,E2,3,0.4286,0.7734,1.85,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+12101,Punta Arenas,De Magallanes y de la Antártica Chilena,122999,E5,3,0.4286,0.7734,1.09,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+12301,Porvenir,De Magallanes y de la Antártica Chilena,5954,E3,3,0.4286,0.7734,1.64,,,Sin patrón,Sin evidencia estadística,2,Sin patrón,Rural
+13107,Huechuraba,Metropolitana de Santiago,78988,E5,3,0.4286,0.7734,3.86,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13108,Independencia,Metropolitana de Santiago,92552,E5,3,0.4286,0.7734,3.42,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13110,La Florida,Metropolitana de Santiago,312069,E6,3,0.4286,0.7734,1.3,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13112,La Pintana,Metropolitana de Santiago,135686,E5,3,0.4286,0.7734,1.77,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13114,Las Condes,Metropolitana de Santiago,283455,E6,3,0.4286,0.7734,2.94,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13115,Lo Barnechea,Metropolitana de Santiago,92196,E5,3,0.4286,0.7734,5.96,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13119,Maipú,Metropolitana de Santiago,401421,E6,3,0.4286,0.7734,2.58,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13120,Ñuñoa,Metropolitana de Santiago,216817,E6,3,0.4286,0.7734,3.22,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13122,Peñalolén,Metropolitana de Santiago,189348,E6,3,0.4286,0.7734,1.85,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13124,Pudahuel,Metropolitana de Santiago,176284,E6,3,0.4286,0.7734,2.55,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13125,Quilicura,Metropolitana de Santiago,155998,E6,3,0.4286,0.7734,5.09,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13128,Renca,Metropolitana de Santiago,115313,E5,3,0.4286,0.7734,1.35,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13130,San Miguel,Metropolitana de Santiago,119383,E5,3,0.4286,0.7734,3.46,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13132,Vitacura,Metropolitana de Santiago,87395,E5,3,0.4286,0.7734,2.31,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13201,Puente Alto,Metropolitana de Santiago,424467,E6,3,0.4286,0.7734,3.88,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13202,Pirque,Metropolitana de Santiago,25291,E4,3,0.4286,0.7734,4.32,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+13203,San José de Maipo,Metropolitana de Santiago,16197,E4,3,0.4286,0.7734,1.9,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+13301,Colina,Metropolitana de Santiago,111213,E5,3,0.4286,0.7734,7.73,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13302,Lampa,Metropolitana de Santiago,79188,E5,3,0.4286,0.7734,10.21,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13303,Tiltil,Metropolitana de Santiago,16003,E4,3,0.4286,0.7734,3.38,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+13401,San Bernardo,Metropolitana de Santiago,233003,E6,3,0.4286,0.7734,1.88,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13402,Buin,Metropolitana de Santiago,88724,E5,3,0.4286,0.7734,6.05,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13404,Paine,Metropolitana de Santiago,62374,E5,3,0.4286,0.7734,5.07,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+13501,Melipilla,Metropolitana de Santiago,106366,E5,3,0.4286,0.7734,3.19,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13503,Curacaví,Metropolitana de Santiago,30226,E4,3,0.4286,0.7734,4.71,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+13504,María Pinto,Metropolitana de Santiago,13236,E3,3,0.4286,0.7734,5.03,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+13601,Talagante,Metropolitana de Santiago,62291,E5,3,0.4286,0.7734,3.26,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13602,El Monte,Metropolitana de Santiago,30144,E4,3,0.4286,0.7734,3.16,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+13603,Isla de Maipo,Metropolitana de Santiago,31518,E4,3,0.4286,0.7734,4.49,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+13604,Padre Hurtado,Metropolitana de Santiago,57456,E5,3,0.4286,0.7734,8.13,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+13605,Peñaflor,Metropolitana de Santiago,75742,E5,3,0.4286,0.7734,2.87,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+14101,Valdivia,De los Ríos,147528,E5,3,0.4286,0.7734,2.49,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+14103,Lanco,De los Ríos,17310,E4,3,0.4286,0.7734,2.04,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+14104,Los Lagos,De los Ríos,19688,E4,3,0.4286,0.7734,1.65,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+14106,Mariquina,De los Ríos,20980,E4,3,0.4286,0.7734,3.34,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+14107,Paillaco,De los Ríos,20044,E4,3,0.4286,0.7734,1.37,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+14108,Panguipulli,De los Ríos,37741,E4,3,0.4286,0.7734,2.43,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+15101,Arica,De Arica y Parinacota,188577,E6,3,0.4286,0.7734,2.79,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+16101,Chillán,De Ñuble,161737,E6,3,0.4286,0.7734,2.16,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Urbana
+16102,Bulnes,De Ñuble,21449,E4,3,0.4286,0.7734,1.5,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+16103,Chillán Viejo,De Ñuble,24981,E4,3,0.4286,0.7734,4.88,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+16109,Yungay,De Ñuble,17407,E4,3,0.4286,0.7734,2.19,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Rural
+16201,Quirihue,De Ñuble,10785,E3,3,0.4286,0.7734,0.95,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+16301,San Carlos,De Ñuble,48994,E4,3,0.4286,0.7734,1.42,,,Sin patrón,Sin evidencia estadística,3,Sin patrón,Mixta
+4303,Monte Patria,De Coquimbo,28035,E4,2,0.2857,0.9375,1.32,,,Sin patrón,Sin evidencia estadística,2,Sin patrón,Rural
+8110,Talcahuano,Del Biobío,130191,E5,2,0.2857,0.9375,0.63,,,Sin patrón,Sin evidencia estadística,2,Sin patrón,Urbana
+8304,Laja,Del Biobío,21637,E4,2,0.2857,0.9375,0.72,,,Sin patrón,Sin evidencia estadística,2,Sin patrón,Mixta
+9202,Collipulli,De la Araucanía,22259,E4,2,0.2857,0.9375,1.0,,,Sin patrón,Sin evidencia estadística,2,Sin patrón,Rural
+10202,Ancud,De los Lagos,38691,E4,2,0.2857,0.9375,1.21,,,Sin patrón,Sin evidencia estadística,2,Sin patrón,Mixta
+12202,Antártica,De Magallanes y de la Antártica Chilena,195,E1,2,0.2857,0.9375,13.73,,,Sin patrón,Sin evidencia estadística,2,Sin patrón,
+13102,Cerrillos,Metropolitana de Santiago,66020,E5,2,0.2857,0.9375,0.99,,,Sin patrón,Sin evidencia estadística,2,Sin patrón,Urbana
+13105,El Bosque,Metropolitana de Santiago,131886,E5,2,0.2857,0.9375,1.19,,,Sin patrón,Sin evidencia estadística,2,Sin patrón,Urbana
+13123,Providencia,Metropolitana de Santiago,170044,E6,2,0.2857,0.9375,1.49,,,Sin patrón,Sin evidencia estadística,2,Sin patrón,Urbana
+14204,Río Bueno,De los Ríos,30972,E4,2,0.2857,0.9375,0.93,,,Sin patrón,Sin evidencia estadística,2,Sin patrón,Mixta

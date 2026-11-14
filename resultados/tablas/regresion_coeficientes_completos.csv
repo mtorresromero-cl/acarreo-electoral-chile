@@ -1,0 +1,20 @@
+variable,coef_m1,pval_m1,coef_m2,pval_m2,ic_low_m2,ic_high_m2
+const,74.8186,0.0,74.5509,0.0,67.4019,81.6998
+log_padron,-7.2621,0.0,-7.2352,0.0,-7.8365,-6.6339
+rural,1.5264,0.0117,1.5439,0.0108,0.3568,2.731
+confirmada,,,0.7189,0.6073,-2.0229,3.4607
+region_De Arica y Parinacota,1.5219,0.6393,1.5294,0.6375,-4.8324,7.8911
+region_De Atacama,-2.3328,0.1682,-2.3357,0.1671,-5.6492,0.9778
+region_De Aysén del General Carlos Ibáñez del Campo,-3.072,0.1596,-3.2523,0.1288,-7.4495,0.945
+region_De Coquimbo,-0.3855,0.809,-0.4436,0.782,-3.5854,2.6982
+region_De Magallanes y de la Antártica Chilena,-2.9837,0.3212,-2.9461,0.3276,-8.8444,2.9521
+region_De Tarapacá,2.3649,0.4195,2.2672,0.451,-3.628,8.1624
+region_De Valparaíso,-3.7589,0.0212,-3.761,0.021,-6.9548,-0.5672
+region_De la Araucanía,-1.8476,0.2241,-1.8536,0.2222,-4.8299,1.1227
+region_De los Lagos,-1.6452,0.3278,-1.6682,0.3216,-4.9669,1.6305
+region_De los Ríos,-3.8622,0.0137,-3.87,0.0134,-6.9363,-0.8038
+region_De Ñuble,1.1846,0.4743,1.1522,0.4876,-2.1009,4.4053
+region_Del Biobío,0.0511,0.9738,0.0208,0.9893,-3.0277,3.0694
+region_Del Libertador General Bernardo O'Higgins,0.7429,0.638,0.7458,0.6366,-2.3481,3.8397
+region_Del Maule,0.7042,0.6557,0.6749,0.6694,-2.4235,3.7733
+region_Metropolitana de Santiago,-2.2963,0.1421,-2.3313,0.1362,-5.3975,0.7348

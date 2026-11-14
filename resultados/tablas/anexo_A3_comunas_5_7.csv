@@ -1,0 +1,96 @@
+nombre_comuna,region,estrato,score_acarreo,categoria_sospecha,amplitud_ciclo_promedio
+Pica,De Tarapacá,E1,1.0,Patrón confirmado,6.67
+La Higuera,De Coquimbo,E1,1.0,Patrón confirmado,4.75
+Pencahue,Del Maule,E2,1.0,Patrón confirmado,2.67
+Chanco,Del Maule,E2,1.0,Amplitud insuficiente,1.3
+Quilaco,Del Biobío,E1,1.0,Patrón confirmado,2.03
+Cochamó,De los Lagos,E1,1.0,Patrón confirmado,2.5
+Lago Verde,De Aysén del General Carlos Ibáñez del Campo,E1,1.0,Patrón confirmado,9.84
+O'Higgins,De Aysén del General Carlos Ibáñez del Campo,E1,1.0,Patrón confirmado,8.56
+Tortel,De Aysén del General Carlos Ibáñez del Campo,E1,1.0,Patrón confirmado,10.29
+Portezuelo,De Ñuble,E1,1.0,Patrón confirmado,2.78
+Camiña,De Tarapacá,E1,0.8571,Sospecha moderada,8.51
+Colchane,De Tarapacá,E1,0.8571,Patrón con disrupción,16.25
+Huara,De Tarapacá,E2,0.8571,Patrón con disrupción,11.97
+Alto del Carmen,De Atacama,E1,0.8571,Patrón con disrupción,3.17
+Andacollo,De Coquimbo,E3,0.8571,Patrón probable,0.59
+Petorca,De Valparaíso,E2,0.8571,Patrón probable,1.02
+La Estrella,Del Libertador General Bernardo O'Higgins,E1,0.8571,Sospecha moderada,5.73
+Paredones,Del Libertador General Bernardo O'Higgins,E2,0.8571,Patrón probable,3.55
+Pumanque,Del Libertador General Bernardo O'Higgins,E1,0.8571,Patrón probable,4.95
+Licantén,Del Maule,E2,0.8571,Patrón probable,1.45
+Vichuquén,Del Maule,E1,0.8571,Patrón con disrupción,4.65
+Antuco,Del Biobío,E1,0.8571,Patrón probable,2.16
+Perquenco,De la Araucanía,E2,0.8571,Patrón probable,1.97
+Renaico,De la Araucanía,E2,0.8571,Patrón probable,2.25
+Fresia,De los Lagos,E3,0.8571,Patrón probable,1.22
+Queilén,De los Lagos,E1,0.8571,Patrón con disrupción,2.86
+Quemchi,De los Lagos,E2,0.8571,Patrón probable,1.63
+San Pablo,De los Lagos,E2,0.8571,Patrón probable,1.57
+Guaitecas,De Aysén del General Carlos Ibáñez del Campo,E1,0.8571,Patrón con disrupción,6.17
+Río Verde,De Magallanes y de la Antártica Chilena,E1,0.8571,Patrón con disrupción,7.59
+Primavera,De Magallanes y de la Antártica Chilena,E1,0.8571,Sospecha moderada,9.95
+Timaukel,De Magallanes y de la Antártica Chilena,E1,0.8571,Sospecha moderada,20.31
+Corral,De los Ríos,E1,0.8571,Patrón probable,1.68
+El Carmen,De Ñuble,E3,0.8571,Patrón probable,1.14
+Cobquecura,De Ñuble,E1,0.8571,Patrón probable,3.31
+Ninhue,De Ñuble,E1,0.8571,Patrón con disrupción,3.67
+Trehuaco,De Ñuble,E1,0.8571,Patrón con disrupción,4.2
+Pozo Almonte,De Tarapacá,E3,0.7143,Sospecha moderada,3.28
+Sierra Gorda,De Antofagasta,E1,0.7143,Sospecha moderada,20.12
+Ollagüe,De Antofagasta,E1,0.7143,Sospecha moderada,14.5
+Tierra Amarilla,De Atacama,E3,0.7143,Sospecha moderada,3.16
+Chañaral,De Atacama,E3,0.7143,Sospecha moderada,1.4
+Paihuano,De Coquimbo,E1,0.7143,Sospecha moderada,3.19
+Río Hurtado,De Coquimbo,E1,0.7143,Sospecha moderada,1.76
+Juan Fernández,De Valparaíso,E1,0.7143,Sospecha moderada,5.46
+Panquehue,De Valparaíso,E1,0.7143,Sospecha moderada,2.6
+Navidad,Del Libertador General Bernardo O'Higgins,E1,0.7143,Sospecha moderada,7.15
+Lolol,Del Libertador General Bernardo O'Higgins,E2,0.7143,Sospecha moderada,1.97
+Placilla,Del Libertador General Bernardo O'Higgins,E2,0.7143,Sospecha moderada,2.65
+Empedrado,Del Maule,E1,0.7143,Sospecha moderada,2.76
+Pelarco,Del Maule,E2,0.7143,Sospecha moderada,3.87
+Pelluhue,Del Maule,E2,0.7143,Sospecha moderada,4.91
+Quilleco,Del Biobío,E2,0.7143,Sospecha moderada,1.37
+San Rosendo,Del Biobío,E1,0.7143,Sospecha moderada,2.55
+Alto Biobío,Del Biobío,E1,0.7143,Sospecha moderada,2.82
+Carahue,De la Araucanía,E4,0.7143,Sospecha moderada,1.03
+Curarrehue,De la Araucanía,E2,0.7143,Sospecha moderada,2.58
+Galvarino,De la Araucanía,E3,0.7143,Sospecha moderada,1.14
+Melipeuco,De la Araucanía,E2,0.7143,Sospecha moderada,2.6
+Saavedra,De la Araucanía,E3,0.7143,Sospecha moderada,0.95
+Teodoro Schmidt,De la Araucanía,E3,0.7143,Sospecha moderada,1.32
+Toltén,De la Araucanía,E2,0.7143,Sospecha moderada,0.94
+Cholchol,De la Araucanía,E2,0.7143,Sospecha moderada,4.65
+Ercilla,De la Araucanía,E2,0.7143,Sospecha moderada,1.3
+Los Sauces,De la Araucanía,E2,0.7143,Sospecha moderada,1.6
+Lumaco,De la Araucanía,E2,0.7143,Sospecha moderada,1.57
+Maullín,De los Lagos,E3,0.7143,Sospecha moderada,1.0
+Curaco de Vélez,De los Lagos,E1,0.7143,Sospecha moderada,2.43
+Puqueldón,De los Lagos,E1,0.7143,Sospecha moderada,1.54
+Quinchao,De los Lagos,E2,0.7143,Sospecha moderada,1.92
+Puerto Octay,De los Lagos,E2,0.7143,Sospecha moderada,1.37
+San Juan de la Costa,De los Lagos,E2,0.7143,Sospecha moderada,2.05
+Chaitén,De los Lagos,E1,0.7143,Sospecha moderada,2.15
+Hualaihué,De los Lagos,E2,0.7143,Sospecha moderada,2.88
+Palena,De los Lagos,E1,0.7143,Sospecha moderada,2.17
+Río Ibáñez,De Aysén del General Carlos Ibáñez del Campo,E1,0.7143,Sospecha moderada,3.35
+Laguna Blanca,De Magallanes y de la Antártica Chilena,E1,0.7143,Sospecha moderada,7.61
+Cabo de Hornos,De Magallanes y de la Antártica Chilena,E1,0.7143,Sospecha moderada,5.15
+Torres del Paine,De Magallanes y de la Antártica Chilena,E1,0.7143,Sospecha moderada,10.44
+Conchalí,Metropolitana de Santiago,E6,0.7143,Sospecha moderada,1.57
+Estación Central,Metropolitana de Santiago,E6,0.7143,Sospecha moderada,1.24
+La Reina,Metropolitana de Santiago,E6,0.7143,Sospecha moderada,1.21
+Lo Espejo,Metropolitana de Santiago,E6,0.7143,Sospecha moderada,2.07
+Macul,Metropolitana de Santiago,E6,0.7143,Sospecha moderada,0.99
+Pedro Aguirre Cerda,Metropolitana de Santiago,E6,0.7143,Sospecha moderada,1.62
+Recoleta,Metropolitana de Santiago,E6,0.7143,Sospecha moderada,2.93
+Alhué,Metropolitana de Santiago,E2,0.7143,Sospecha moderada,4.37
+Máfil,De los Ríos,E2,0.7143,Sospecha moderada,2.35
+La Unión,De los Ríos,E5,0.7143,Sospecha moderada,0.78
+Camarones,De Arica y Parinacota,E1,0.7143,Sospecha moderada,16.87
+Putre,De Arica y Parinacota,E2,0.7143,Sospecha moderada,9.79
+General Lagos,De Arica y Parinacota,E1,0.7143,Sospecha moderada,11.96
+Pemuco,De Ñuble,E2,0.7143,Sospecha moderada,1.92
+Ránquil,De Ñuble,E1,0.7143,Sospecha moderada,1.59
+San Fabián,De Ñuble,E1,0.7143,Sospecha moderada,3.4

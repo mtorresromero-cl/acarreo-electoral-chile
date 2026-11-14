@@ -1,0 +1,5 @@
+,Modelo base,Sin año 2021,Sin Región Metropolitana
+dummy_municipal,-0.279***,0.047,-0.264***
+Q1_x_municipal,-0.665,-0.176,-0.640
+Q2_x_municipal,-0.264*,-0.563**,-0.275*
+voto_oblig,0.247,-1.511,-0.619

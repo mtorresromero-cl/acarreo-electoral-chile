@@ -1,0 +1,8 @@
+categoria,N,part_M,part_P,dif_MP,pct_M_mayor_P,consistencia
+Evidencia estadística sólida,9,62.7,43.6,19.0,100.0,1.0
+"Evidencia estadística sólida, oscilación moderada",1,65.7,49.3,16.3,100.0,1.0
+Evidencia estadística relevante,14,59.6,47.3,12.4,100.0,0.976
+Evidencia estadística relevante con interrupción externa,9,59.6,37.7,21.8,100.0,1.0
+"Evidencia estadística relevante, fallo demográfico específico",4,55.2,30.6,24.6,100.0,1.0
+Evidencia estadística moderada,58,53.1,43.0,10.1,86.2,0.851
+Sin evidencia estadística,251,47.1,47.6,-0.5,53.4,0.507

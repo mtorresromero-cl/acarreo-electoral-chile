@@ -1,0 +1,132 @@
+nombre_comuna,region,score_acarreo,score_6pares,categoria_sospecha,categoria_6pares,amplitud_ciclo_promedio
+Pica,De Tarapacá,1.0,1.0,Patrón confirmado,Confirmado (6p),6.67
+La Higuera,De Coquimbo,1.0,1.0,Patrón confirmado,Confirmado (6p),4.75
+Pencahue,Del Maule,1.0,1.0,Patrón confirmado,Confirmado (6p),2.67
+Chanco,Del Maule,1.0,1.0,Amplitud insuficiente,Amplitud insuf.,1.3
+Quilaco,Del Biobío,1.0,1.0,Patrón confirmado,Confirmado (6p),2.03
+Cochamó,De los Lagos,1.0,1.0,Patrón confirmado,Confirmado (6p),2.5
+Lago Verde,De Aysén del General Carlos Ibáñez del Campo,1.0,1.0,Patrón confirmado,Confirmado (6p),9.84
+O'Higgins,De Aysén del General Carlos Ibáñez del Campo,1.0,1.0,Patrón confirmado,Confirmado (6p),8.56
+Tortel,De Aysén del General Carlos Ibáñez del Campo,1.0,1.0,Patrón confirmado,Confirmado (6p),10.29
+Portezuelo,De Ñuble,1.0,1.0,Patrón confirmado,Confirmado (6p),2.78
+Andacollo,De Coquimbo,0.8571,1.0,Patrón probable,Amplitud insuf.,0.59
+Petorca,De Valparaíso,0.8571,1.0,Patrón probable,Amplitud insuf.,1.02
+Paredones,Del Libertador General Bernardo O'Higgins,0.8571,1.0,Patrón probable,Confirmado (6p),3.55
+Antuco,Del Biobío,0.8571,1.0,Patrón probable,Confirmado (6p),2.16
+Perquenco,De la Araucanía,0.8571,1.0,Patrón probable,Confirmado (6p),1.97
+Renaico,De la Araucanía,0.8571,1.0,Patrón probable,Confirmado (6p),2.25
+Fresia,De los Lagos,0.8571,1.0,Patrón probable,Amplitud insuf.,1.22
+Quemchi,De los Lagos,0.8571,1.0,Patrón probable,Confirmado (6p),1.63
+San Pablo,De los Lagos,0.8571,1.0,Patrón probable,Confirmado (6p),1.57
+El Carmen,De Ñuble,0.8571,1.0,Patrón probable,Amplitud insuf.,1.14
+Camiña,De Tarapacá,0.8571,0.8333,Sospecha moderada,Probable (6p),8.51
+Colchane,De Tarapacá,0.8571,0.8333,Patrón con disrupción,Probable (6p),16.25
+Huara,De Tarapacá,0.8571,0.8333,Patrón con disrupción,Probable (6p),11.97
+Alto del Carmen,De Atacama,0.8571,0.8333,Patrón con disrupción,Probable (6p),3.17
+La Estrella,Del Libertador General Bernardo O'Higgins,0.8571,0.8333,Sospecha moderada,Probable (6p),5.73
+Pumanque,Del Libertador General Bernardo O'Higgins,0.8571,0.8333,Patrón probable,Probable (6p),4.95
+Licantén,Del Maule,0.8571,0.8333,Patrón probable,Probable (6p),1.45
+Vichuquén,Del Maule,0.8571,0.8333,Patrón con disrupción,Probable (6p),4.65
+Queilén,De los Lagos,0.8571,0.8333,Patrón con disrupción,Probable (6p),2.86
+Guaitecas,De Aysén del General Carlos Ibáñez del Campo,0.8571,0.8333,Patrón con disrupción,Probable (6p),6.17
+Río Verde,De Magallanes y de la Antártica Chilena,0.8571,0.8333,Patrón con disrupción,Probable (6p),7.59
+Primavera,De Magallanes y de la Antártica Chilena,0.8571,0.8333,Sospecha moderada,Probable (6p),9.95
+Timaukel,De Magallanes y de la Antártica Chilena,0.8571,0.8333,Sospecha moderada,Probable (6p),20.31
+Corral,De los Ríos,0.8571,0.8333,Patrón probable,Probable (6p),1.68
+Cobquecura,De Ñuble,0.8571,0.8333,Patrón probable,Probable (6p),3.31
+Ninhue,De Ñuble,0.8571,0.8333,Patrón con disrupción,Probable (6p),3.67
+Trehuaco,De Ñuble,0.8571,0.8333,Patrón con disrupción,Probable (6p),4.2
+Pozo Almonte,De Tarapacá,0.7143,0.8333,Sospecha moderada,Probable (6p),3.28
+Chañaral,De Atacama,0.7143,0.8333,Sospecha moderada,Probable (6p),1.4
+Paihuano,De Coquimbo,0.7143,0.8333,Sospecha moderada,Probable (6p),3.19
+Río Hurtado,De Coquimbo,0.7143,0.8333,Sospecha moderada,Probable (6p),1.76
+Panquehue,De Valparaíso,0.7143,0.8333,Sospecha moderada,Probable (6p),2.6
+Navidad,Del Libertador General Bernardo O'Higgins,0.7143,0.8333,Sospecha moderada,Probable (6p),7.15
+Lolol,Del Libertador General Bernardo O'Higgins,0.7143,0.8333,Sospecha moderada,Probable (6p),1.97
+Empedrado,Del Maule,0.7143,0.8333,Sospecha moderada,Probable (6p),2.76
+Pelarco,Del Maule,0.7143,0.8333,Sospecha moderada,Probable (6p),3.87
+Quilleco,Del Biobío,0.7143,0.8333,Sospecha moderada,Probable (6p),1.37
+Carahue,De la Araucanía,0.7143,0.8333,Sospecha moderada,Probable (6p),1.03
+Curarrehue,De la Araucanía,0.7143,0.8333,Sospecha moderada,Probable (6p),2.58
+Galvarino,De la Araucanía,0.7143,0.8333,Sospecha moderada,Probable (6p),1.14
+Melipeuco,De la Araucanía,0.7143,0.8333,Sospecha moderada,Probable (6p),2.6
+Saavedra,De la Araucanía,0.7143,0.8333,Sospecha moderada,Probable (6p),0.95
+Toltén,De la Araucanía,0.7143,0.8333,Sospecha moderada,Probable (6p),0.94
+Cholchol,De la Araucanía,0.7143,0.8333,Sospecha moderada,Probable (6p),4.65
+Ercilla,De la Araucanía,0.7143,0.8333,Sospecha moderada,Probable (6p),1.3
+Los Sauces,De la Araucanía,0.7143,0.8333,Sospecha moderada,Probable (6p),1.6
+Lumaco,De la Araucanía,0.7143,0.8333,Sospecha moderada,Probable (6p),1.57
+Maullín,De los Lagos,0.7143,0.8333,Sospecha moderada,Probable (6p),1.0
+Puqueldón,De los Lagos,0.7143,0.8333,Sospecha moderada,Probable (6p),1.54
+Quinchao,De los Lagos,0.7143,0.8333,Sospecha moderada,Probable (6p),1.92
+Puerto Octay,De los Lagos,0.7143,0.8333,Sospecha moderada,Probable (6p),1.37
+San Juan de la Costa,De los Lagos,0.7143,0.8333,Sospecha moderada,Probable (6p),2.05
+Hualaihué,De los Lagos,0.7143,0.8333,Sospecha moderada,Probable (6p),2.88
+Río Ibáñez,De Aysén del General Carlos Ibáñez del Campo,0.7143,0.8333,Sospecha moderada,Probable (6p),3.35
+Macul,Metropolitana de Santiago,0.7143,0.8333,Sospecha moderada,Probable (6p),0.99
+Recoleta,Metropolitana de Santiago,0.7143,0.8333,Sospecha moderada,Probable (6p),2.93
+Máfil,De los Ríos,0.7143,0.8333,Sospecha moderada,Probable (6p),2.35
+La Unión,De los Ríos,0.7143,0.8333,Sospecha moderada,Probable (6p),0.78
+Pemuco,De Ñuble,0.7143,0.8333,Sospecha moderada,Probable (6p),1.92
+San Fabián,De Ñuble,0.7143,0.8333,Sospecha moderada,Probable (6p),3.4
+Taltal,De Antofagasta,0.5714,0.6667,Sin patrón,Sospecha moderada,1.56
+Calama,De Antofagasta,0.5714,0.6667,Sin patrón,Sospecha moderada,2.18
+Tocopilla,De Antofagasta,0.5714,0.6667,Sin patrón,Sospecha moderada,1.2
+Canela,De Coquimbo,0.5714,0.6667,Sin patrón,Sospecha moderada,1.74
+Combarbalá,De Coquimbo,0.5714,0.6667,Sin patrón,Sospecha moderada,0.84
+Punitaqui,De Coquimbo,0.5714,0.6667,Sin patrón,Sospecha moderada,2.19
+Valparaíso,De Valparaíso,0.5714,0.6667,Sin patrón,Sospecha moderada,0.87
+Los Andes,De Valparaíso,0.5714,0.6667,Sin patrón,Sospecha moderada,1.39
+Papudo,De Valparaíso,0.5714,0.6667,Sin patrón,Sospecha moderada,6.3
+Zapallar,De Valparaíso,0.5714,0.6667,Sin patrón,Sospecha moderada,6.35
+Calera,De Valparaíso,0.5714,0.6667,Sin patrón,Sospecha moderada,1.08
+Cartagena,De Valparaíso,0.5714,0.6667,Sin patrón,Sospecha moderada,4.62
+El Tabo,De Valparaíso,0.5714,0.6667,Sin patrón,Sospecha moderada,11.0
+Santo Domingo,De Valparaíso,0.5714,0.6667,Sin patrón,Sospecha moderada,4.52
+Catemu,De Valparaíso,0.5714,0.6667,Sin patrón,Sospecha moderada,1.54
+Codegua,Del Libertador General Bernardo O'Higgins,0.5714,0.6667,Sin patrón,Sospecha moderada,2.8
+Coinco,Del Libertador General Bernardo O'Higgins,0.5714,0.6667,Sin patrón,Sospecha moderada,2.59
+Olivar,Del Libertador General Bernardo O'Higgins,0.5714,0.6667,Sin patrón,Sospecha moderada,2.59
+Quinta de Tilcoco,Del Libertador General Bernardo O'Higgins,0.5714,0.6667,Sin patrón,Sospecha moderada,1.76
+Litueche,Del Libertador General Bernardo O'Higgins,0.5714,0.6667,Sin patrón,Sospecha moderada,6.32
+Marchigüe,Del Libertador General Bernardo O'Higgins,0.5714,0.6667,Sin patrón,Sospecha moderada,3.7
+Chépica,Del Libertador General Bernardo O'Higgins,0.5714,0.6667,Sin patrón,Sospecha moderada,1.39
+Curepto,Del Maule,0.5714,0.6667,Sin patrón,Sospecha moderada,0.86
+Río Claro,Del Maule,0.5714,0.6667,Sin patrón,Sospecha moderada,3.37
+San Rafael,Del Maule,0.5714,0.6667,Sin patrón,Sospecha moderada,4.31
+Villa Alegre,Del Maule,0.5714,0.6667,Sin patrón,Sospecha moderada,2.89
+Concepción,Del Biobío,0.5714,0.6667,Sin patrón,Sospecha moderada,0.55
+Florida,Del Biobío,0.5714,0.6667,Sin patrón,Sospecha moderada,2.01
+Lota,Del Biobío,0.5714,0.6667,Sin patrón,Sospecha moderada,1.1
+Penco,Del Biobío,0.5714,0.6667,Sin patrón,Sospecha moderada,1.18
+Santa Juana,Del Biobío,0.5714,0.6667,Sin patrón,Sospecha moderada,2.09
+Hualpén,Del Biobío,0.5714,0.6667,Sin patrón,Sospecha moderada,0.92
+Contulmo,Del Biobío,0.5714,0.6667,Sin patrón,Sospecha moderada,1.66
+Tirúa,Del Biobío,0.5714,0.6667,Sin patrón,Sospecha moderada,1.75
+Mulchén,Del Biobío,0.5714,0.6667,Sin patrón,Sospecha moderada,1.0
+Negrete,Del Biobío,0.5714,0.6667,Sin patrón,Sospecha moderada,2.55
+Cunco,De la Araucanía,0.5714,0.6667,Sin patrón,Sospecha moderada,1.34
+Gorbea,De la Araucanía,0.5714,0.6667,Sin patrón,Sospecha moderada,0.7
+Angol,De la Araucanía,0.5714,0.6667,Sin patrón,Sospecha moderada,1.14
+Curacautín,De la Araucanía,0.5714,0.6667,Sin patrón,Sospecha moderada,0.74
+Lonquimay,De la Araucanía,0.5714,0.6667,Sin patrón,Sospecha moderada,1.58
+Traiguén,De la Araucanía,0.5714,0.6667,Sin patrón,Sospecha moderada,1.0
+Purranque,De los Lagos,0.5714,0.6667,Sin patrón,Sospecha moderada,0.73
+Puyehue,De los Lagos,0.5714,0.6667,Sin patrón,Sospecha moderada,2.08
+Río Negro,De los Lagos,0.5714,0.6667,Sin patrón,Sospecha moderada,1.08
+Cisnes,De Aysén del General Carlos Ibáñez del Campo,0.5714,0.6667,Sin patrón,Sospecha moderada,2.69
+Chile Chico,De Aysén del General Carlos Ibáñez del Campo,0.5714,0.6667,Sin patrón,Sospecha moderada,1.31
+Natales,De Magallanes y de la Antártica Chilena,0.5714,0.6667,Sin patrón,Sospecha moderada,2.43
+Santiago,Metropolitana de Santiago,0.5714,0.6667,Sin patrón,Sospecha moderada,5.62
+Quinta Normal,Metropolitana de Santiago,0.5714,0.6667,Sin patrón,Sospecha moderada,1.06
+Calera de Tango,Metropolitana de Santiago,0.5714,0.6667,Sin patrón,Sospecha moderada,3.03
+San Pedro,Metropolitana de Santiago,0.5714,0.6667,Sin patrón,Sospecha moderada,3.77
+Futrono,De los Ríos,0.5714,0.6667,Sin patrón,Sospecha moderada,2.47
+Lago Ranco,De los Ríos,0.5714,0.6667,Sin patrón,Sospecha moderada,3.27
+Pinto,De Ñuble,0.5714,0.6667,Sin patrón,Sospecha moderada,2.69
+Quillón,De Ñuble,0.5714,0.6667,Sin patrón,Sospecha moderada,3.27
+San Ignacio,De Ñuble,0.5714,0.6667,Sin patrón,Sospecha moderada,2.19
+Coelemu,De Ñuble,0.5714,0.6667,Sin patrón,Sospecha moderada,1.09
+Coihueco,De Ñuble,0.5714,0.6667,Sin patrón,Sospecha moderada,3.13
+Ñiquén,De Ñuble,0.5714,0.6667,Sin patrón,Sospecha moderada,2.49
+San Nicolás,De Ñuble,0.5714,0.6667,Sin patrón,Sospecha moderada,5.15

@@ -1,0 +1,11 @@
+nombre_comuna,region,estrato_paper,CLASIFICACION,TIPO_COM,amplitud_ciclo_promedio,p_valor_binomial
+Tortel,Aysén,E1,Rural,3.0,10.29,0.0078
+Lago Verde,Aysén,E1,Rural,3.0,9.84,0.0078
+O'Higgins,Aysén,E1,Rural,3.0,8.56,0.0078
+Pica,Tarapacá,E3,Rural,3.0,6.67,0.0078
+La Higuera,Coquimbo,E2,Rural,3.0,4.75,0.0078
+Portezuelo,Ñuble,E3,Rural,3.0,2.78,0.0078
+Pencahue,Maule,E3,Rural,3.0,2.67,0.0078
+Cochamó,Los Lagos,E2,Rural,3.0,2.5,0.0078
+Quilaco,Biobío,E2,Rural,3.0,2.03,0.0078
+Chanco,Maule,E3,Rural,3.0,1.3,0.0078

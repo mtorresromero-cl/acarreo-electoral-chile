@@ -1,0 +1,5 @@
+provincia,comuna_receptora,score_receptor,categoria_receptora,comuna_emisora,score_inverso_full,estrato_emisora,padron_emisora_2013
+Biobío,Quilaco,1.0,Patrón confirmado,Laja,0.7143,E4,20743
+Biobío,Antuco,0.8571,Patrón probable,Laja,0.7143,E4,20743
+Malleco,Renaico,0.8571,Patrón probable,Collipulli,0.7143,E4,20876
+Chiloé,Quemchi,0.8571,Patrón probable,Ancud,0.7143,E5,36460

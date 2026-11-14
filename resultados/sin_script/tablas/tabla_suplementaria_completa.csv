@@ -1,0 +1,347 @@
+﻿Región,Comuna,Estrato,Score,Categoría,Amplitud promedio (%),Diferencial M–P (pp)
+Arica y Parinacota,Arica,E6,3/7,Sin evidencia estadística,2.79,-9.86
+Arica y Parinacota,Camarones,E2,5/7,Evidencia estadística moderada,16.87,24.58
+Arica y Parinacota,General Lagos,E1,5/7,Evidencia estadística moderada,11.96,19.42
+Arica y Parinacota,Putre,E2,5/7,Evidencia estadística moderada,9.79,8.99
+Tarapacá,Alto Hospicio,E5,3/7,Sin evidencia estadística,9.28,-6.23
+Tarapacá,Camiña,E2,6/7,"Evidencia relevante, fallo demográfico específico",8.51,25.76
+Tarapacá,Colchane,E2,6/7,Evidencia relevante con interrupción externa,16.25,32.38
+Tarapacá,Huara,E2,6/7,Evidencia relevante con interrupción externa,11.97,8.58
+Tarapacá,Iquique,E6,3/7,Sin evidencia estadística,2.22,-7.11
+Tarapacá,Pica,E3,7/7,Evidencia estadística sólida,6.67,15.64
+Tarapacá,Pozo Almonte,E3,5/7,Evidencia estadística moderada,3.28,5.91
+Antofagasta,Antofagasta,E6,3/7,Sin evidencia estadística,3.65,-10.71
+Antofagasta,Calama,E5,4/7,Sin evidencia estadística,2.18,-9.53
+Antofagasta,María Elena,E3,4/7,Sin evidencia estadística,4.89,6.65
+Antofagasta,Mejillones,E3,3/7,Sin evidencia estadística,3.82,12.26
+Antofagasta,Ollagüe,E1,5/7,Evidencia estadística moderada,14.5,29.18
+Antofagasta,San Pedro de Atacama,E3,3/7,Sin evidencia estadística,7.5,9.98
+Antofagasta,Sierra Gorda,E1,5/7,Evidencia estadística moderada,20.12,15.88
+Antofagasta,Taltal,E3,4/7,Sin evidencia estadística,1.56,11.69
+Antofagasta,Tocopilla,E4,4/7,Sin evidencia estadística,1.2,1.29
+Atacama,Alto del Carmen,E2,6/7,Evidencia relevante con interrupción externa,3.17,15.11
+Atacama,Caldera,E4,3/7,Sin evidencia estadística,3.97,3.68
+Atacama,Chañaral,E3,5/7,Evidencia estadística moderada,1.4,4.12
+Atacama,Copiapó,E5,3/7,Sin evidencia estadística,2.59,-7.95
+Atacama,Diego de Almagro,E3,4/7,Sin evidencia estadística,3.54,1.12
+Atacama,Freirina,E3,3/7,Sin evidencia estadística,2.67,9.98
+Atacama,Huasco,E3,3/7,Sin evidencia estadística,2.18,8.02
+Atacama,Tierra Amarilla,E3,5/7,Evidencia estadística moderada,3.16,8.97
+Atacama,Vallenar,E4,3/7,Sin evidencia estadística,1.28,-4.44
+Coquimbo,Andacollo,E3,6/7,Evidencia estadística relevante,0.59,7.81
+Coquimbo,Canela,E3,4/7,Sin evidencia estadística,1.74,13.78
+Coquimbo,Combarbalá,E3,4/7,Sin evidencia estadística,0.84,5.99
+Coquimbo,Coquimbo,E6,3/7,Sin evidencia estadística,4.92,-9.83
+Coquimbo,Illapel,E4,3/7,Sin evidencia estadística,1.34,2.75
+Coquimbo,La Higuera,E2,7/7,Evidencia estadística sólida,4.75,14.48
+Coquimbo,La Serena,E6,3/7,Sin evidencia estadística,5.03,-14.86
+Coquimbo,Los Vilos,E4,3/7,Sin evidencia estadística,2.66,1.44
+Coquimbo,Monte Patria,E4,2/7,Sin evidencia estadística,1.32,3.31
+Coquimbo,Ovalle,E5,3/7,Sin evidencia estadística,2.32,-4.65
+Coquimbo,Paihuano,E3,5/7,Evidencia estadística moderada,3.19,17.81
+Coquimbo,Punitaqui,E3,4/7,Sin evidencia estadística,2.19,6.59
+Coquimbo,Río Hurtado,E2,5/7,Evidencia estadística moderada,1.76,12.17
+Coquimbo,Salamanca,E4,3/7,Sin evidencia estadística,2.52,2.18
+Coquimbo,Vicuña,E4,3/7,Sin evidencia estadística,3.04,7.37
+Valparaíso,Algarrobo,E4,3/7,Sin evidencia estadística,7.63,-1.8
+Valparaíso,Cabildo,E4,3/7,Sin evidencia estadística,0.78,3.07
+Valparaíso,Calera,E4,4/7,Sin evidencia estadística,1.08,-6.15
+Valparaíso,Calle Larga,E3,3/7,Sin evidencia estadística,3.18,-1.21
+Valparaíso,Cartagena,E4,4/7,Sin evidencia estadística,4.62,-0.95
+Valparaíso,Casablanca,E4,3/7,Sin evidencia estadística,3.55,0.02
+Valparaíso,Catemu,E3,4/7,Sin evidencia estadística,1.54,4.62
+Valparaíso,Concón,E4,3/7,Sin evidencia estadística,6.62,-7.12
+Valparaíso,El Quisco,E4,3/7,Sin evidencia estadística,8.49,0.78
+Valparaíso,El Tabo,E4,4/7,Sin evidencia estadística,11.0,2.28
+Valparaíso,Hijuelas,E4,3/7,Sin evidencia estadística,2.36,2.46
+Valparaíso,Isla de Pascua,E3,3/7,Sin evidencia estadística,6.1,9.5
+Valparaíso,Juan Fernández,E1,5/7,Evidencia estadística moderada,5.46,28.17
+Valparaíso,La Cruz,E4,3/7,Sin evidencia estadística,6.71,-1.34
+Valparaíso,La Ligua,E4,3/7,Sin evidencia estadística,2.54,1.31
+Valparaíso,Limache,E4,3/7,Sin evidencia estadística,3.61,-5.3
+Valparaíso,Llay-Llay,E4,3/7,Sin evidencia estadística,1.59,-1.39
+Valparaíso,Los Andes,E5,4/7,Sin evidencia estadística,1.39,-9.9
+Valparaíso,Nogales,E4,3/7,Sin evidencia estadística,1.25,1.54
+Valparaíso,Olmué,E4,3/7,Sin evidencia estadística,3.74,3.52
+Valparaíso,Panquehue,E3,5/7,Evidencia estadística moderada,2.6,9.39
+Valparaíso,Papudo,E3,4/7,Sin evidencia estadística,6.3,13.29
+Valparaíso,Petorca,E3,6/7,Evidencia estadística relevante,1.02,7.3
+Valparaíso,Puchuncaví,E4,3/7,Sin evidencia estadística,7.52,7.24
+Valparaíso,Putaendo,E3,3/7,Sin evidencia estadística,1.98,1.64
+Valparaíso,Quillota,E5,3/7,Sin evidencia estadística,2.29,-7.99
+Valparaíso,Quilpué,E5,3/7,Sin evidencia estadística,2.8,-14.16
+Valparaíso,Quintero,E4,3/7,Sin evidencia estadística,4.79,1.88
+Valparaíso,Rinconada,E3,3/7,Sin evidencia estadística,4.34,11.77
+Valparaíso,San Antonio,E5,3/7,Sin evidencia estadística,1.31,-10.4
+Valparaíso,San Esteban,E4,3/7,Sin evidencia estadística,3.22,1.5
+Valparaíso,San Felipe,E5,3/7,Sin evidencia estadística,1.68,-6.57
+Valparaíso,Santa María,E3,3/7,Sin evidencia estadística,2.15,0.92
+Valparaíso,Santo Domingo,E3,4/7,Sin evidencia estadística,4.52,-7.58
+Valparaíso,Valparaíso,E6,4/7,Sin evidencia estadística,0.87,-8.69
+Valparaíso,Villa Alemana,E5,3/7,Sin evidencia estadística,4.31,-13.53
+Valparaíso,Viña del Mar,E6,3/7,Sin evidencia estadística,1.17,-12.86
+Valparaíso,Zapallar,E3,4/7,Sin evidencia estadística,6.35,5.77
+Metropolitana de Santiago,Alhué,E3,5/7,Evidencia estadística moderada,4.37,13.67
+Metropolitana de Santiago,Buin,E5,3/7,Sin evidencia estadística,6.05,-4.49
+Metropolitana de Santiago,Calera de Tango,E4,4/7,Sin evidencia estadística,3.03,-1.47
+Metropolitana de Santiago,Cerrillos,E5,2/7,Sin evidencia estadística,0.99,-9.66
+Metropolitana de Santiago,Cerro Navia,E5,4/7,Sin evidencia estadística,1.09,-7.33
+Metropolitana de Santiago,Colina,E5,3/7,Sin evidencia estadística,7.73,-8.39
+Metropolitana de Santiago,Conchalí,E5,5/7,Evidencia estadística moderada,1.57,-12.06
+Metropolitana de Santiago,Curacaví,E4,3/7,Sin evidencia estadística,4.71,-0.27
+Metropolitana de Santiago,El Bosque,E5,2/7,Sin evidencia estadística,1.19,-12.98
+Metropolitana de Santiago,El Monte,E4,3/7,Sin evidencia estadística,3.16,-0.35
+Metropolitana de Santiago,Estación Central,E5,5/7,Evidencia estadística moderada,1.24,-10.0
+Metropolitana de Santiago,Huechuraba,E5,3/7,Sin evidencia estadística,3.86,-8.56
+Metropolitana de Santiago,Independencia,E5,3/7,Sin evidencia estadística,3.42,-7.56
+Metropolitana de Santiago,Isla de Maipo,E4,3/7,Sin evidencia estadística,4.49,-3.7
+Metropolitana de Santiago,La Cisterna,E5,4/7,Sin evidencia estadística,0.94,-13.92
+Metropolitana de Santiago,La Florida,E6,3/7,Sin evidencia estadística,1.3,-12.59
+Metropolitana de Santiago,La Granja,E5,4/7,Sin evidencia estadística,1.52,-12.72
+Metropolitana de Santiago,La Pintana,E5,3/7,Sin evidencia estadística,1.77,-9.51
+Metropolitana de Santiago,La Reina,E5,5/7,Evidencia estadística moderada,1.21,-14.96
+Metropolitana de Santiago,Lampa,E5,3/7,Sin evidencia estadística,10.21,-3.72
+Metropolitana de Santiago,Las Condes,E6,3/7,Sin evidencia estadística,2.94,-18.18
+Metropolitana de Santiago,Lo Barnechea,E5,3/7,Sin evidencia estadística,5.96,-14.41
+Metropolitana de Santiago,Lo Espejo,E5,5/7,Evidencia estadística moderada,2.07,-10.78
+Metropolitana de Santiago,Lo Prado,E5,4/7,Sin evidencia estadística,1.72,-12.57
+Metropolitana de Santiago,Macul,E5,5/7,Evidencia estadística moderada,0.99,-13.0
+Metropolitana de Santiago,Maipú,E6,3/7,Sin evidencia estadística,2.58,-13.9
+Metropolitana de Santiago,María Pinto,E3,3/7,Sin evidencia estadística,5.03,3.5
+Metropolitana de Santiago,Melipilla,E5,3/7,Sin evidencia estadística,3.19,-8.57
+Metropolitana de Santiago,Padre Hurtado,E5,3/7,Sin evidencia estadística,8.13,-6.34
+Metropolitana de Santiago,Paine,E5,3/7,Sin evidencia estadística,5.07,-5.52
+Metropolitana de Santiago,Pedro Aguirre Cerda,E5,5/7,Evidencia estadística moderada,1.62,-11.14
+Metropolitana de Santiago,Peñaflor,E5,3/7,Sin evidencia estadística,2.87,-4.83
+Metropolitana de Santiago,Peñalolén,E6,3/7,Sin evidencia estadística,1.85,-12.35
+Metropolitana de Santiago,Pirque,E4,3/7,Sin evidencia estadística,4.32,-6.72
+Metropolitana de Santiago,Providencia,E6,2/7,Sin evidencia estadística,1.49,-10.41
+Metropolitana de Santiago,Pudahuel,E6,3/7,Sin evidencia estadística,2.55,-13.26
+Metropolitana de Santiago,Puente Alto,E6,3/7,Sin evidencia estadística,3.88,-12.72
+Metropolitana de Santiago,Quilicura,E6,3/7,Sin evidencia estadística,5.09,-9.2
+Metropolitana de Santiago,Quinta Normal,E5,4/7,Sin evidencia estadística,1.06,-12.12
+Metropolitana de Santiago,Recoleta,E5,5/7,Evidencia estadística moderada,2.93,-10.78
+Metropolitana de Santiago,Renca,E5,3/7,Sin evidencia estadística,1.35,-8.19
+Metropolitana de Santiago,San Bernardo,E6,3/7,Sin evidencia estadística,1.88,-11.55
+Metropolitana de Santiago,San Joaquín,E5,4/7,Sin evidencia estadística,1.05,-14.09
+Metropolitana de Santiago,San José de Maipo,E4,3/7,Sin evidencia estadística,1.9,-1.26
+Metropolitana de Santiago,San Miguel,E5,3/7,Sin evidencia estadística,3.46,-13.59
+Metropolitana de Santiago,San Pedro,E3,4/7,Sin evidencia estadística,3.77,12.08
+Metropolitana de Santiago,San Ramón,E5,4/7,Sin evidencia estadística,1.71,-10.02
+Metropolitana de Santiago,Santiago,E6,4/7,Sin evidencia estadística,5.62,-11.43
+Metropolitana de Santiago,Talagante,E5,3/7,Sin evidencia estadística,3.26,-7.63
+Metropolitana de Santiago,Tiltil,E4,3/7,Sin evidencia estadística,3.38,0.33
+Metropolitana de Santiago,Vitacura,E5,3/7,Sin evidencia estadística,2.31,-17.42
+Metropolitana de Santiago,Ñuñoa,E6,3/7,Sin evidencia estadística,3.22,-15.92
+Libertador Gral. Bernardo O'Higgins,Chimbarongo,E4,3/7,Sin evidencia estadística,2.22,-2.01
+Libertador Gral. Bernardo O'Higgins,Chépica,E3,4/7,Sin evidencia estadística,1.39,10.19
+Libertador Gral. Bernardo O'Higgins,Codegua,E3,4/7,Sin evidencia estadística,2.8,10.7
+Libertador Gral. Bernardo O'Higgins,Coinco,E3,4/7,Sin evidencia estadística,2.59,12.02
+Libertador Gral. Bernardo O'Higgins,Coltauco,E4,3/7,Sin evidencia estadística,3.46,4.41
+Libertador Gral. Bernardo O'Higgins,Doñihue,E4,3/7,Sin evidencia estadística,2.37,3.36
+Libertador Gral. Bernardo O'Higgins,Graneros,E4,3/7,Sin evidencia estadística,2.54,1.06
+Libertador Gral. Bernardo O'Higgins,La Estrella,E2,6/7,"Evidencia relevante, fallo demográfico específico",5.73,20.43
+Libertador Gral. Bernardo O'Higgins,Las Cabras,E4,3/7,Sin evidencia estadística,3.69,6.27
+Libertador Gral. Bernardo O'Higgins,Litueche,E3,4/7,Sin evidencia estadística,6.32,18.23
+Libertador Gral. Bernardo O'Higgins,Lolol,E3,5/7,Evidencia estadística moderada,1.97,19.87
+Libertador Gral. Bernardo O'Higgins,Machalí,E4,3/7,Sin evidencia estadística,7.06,-5.78
+Libertador Gral. Bernardo O'Higgins,Malloa,E3,3/7,Sin evidencia estadística,1.59,8.92
+Libertador Gral. Bernardo O'Higgins,Marchigüe,E3,4/7,Sin evidencia estadística,3.7,16.27
+Libertador Gral. Bernardo O'Higgins,Mostazal,E4,3/7,Sin evidencia estadística,3.27,5.03
+Libertador Gral. Bernardo O'Higgins,Nancagua,E4,3/7,Sin evidencia estadística,1.85,4.38
+Libertador Gral. Bernardo O'Higgins,Navidad,E3,5/7,Evidencia estadística moderada,7.15,11.13
+Libertador Gral. Bernardo O'Higgins,Olivar,E3,4/7,Sin evidencia estadística,2.59,2.73
+Libertador Gral. Bernardo O'Higgins,Palmilla,E3,3/7,Sin evidencia estadística,1.98,9.52
+Libertador Gral. Bernardo O'Higgins,Paredones,E3,6/7,Evidencia estadística relevante,3.55,22.73
+Libertador Gral. Bernardo O'Higgins,Peralillo,E3,3/7,Sin evidencia estadística,2.21,10.62
+Libertador Gral. Bernardo O'Higgins,Peumo,E3,3/7,Sin evidencia estadística,1.37,8.35
+Libertador Gral. Bernardo O'Higgins,Pichidegua,E4,3/7,Sin evidencia estadística,2.29,6.07
+Libertador Gral. Bernardo O'Higgins,Pichilemu,E4,3/7,Sin evidencia estadística,7.43,8.99
+Libertador Gral. Bernardo O'Higgins,Placilla,E3,5/7,Evidencia estadística moderada,2.65,14.93
+Libertador Gral. Bernardo O'Higgins,Pumanque,E2,6/7,Evidencia estadística relevante,4.95,23.05
+Libertador Gral. Bernardo O'Higgins,Quinta de Tilcoco,E3,4/7,Sin evidencia estadística,1.76,6.62
+Libertador Gral. Bernardo O'Higgins,Rancagua,E6,3/7,Sin evidencia estadística,1.95,-12.85
+Libertador Gral. Bernardo O'Higgins,Rengo,E5,3/7,Sin evidencia estadística,2.65,-4.55
+Libertador Gral. Bernardo O'Higgins,Requínoa,E4,3/7,Sin evidencia estadística,3.12,-2.1
+Libertador Gral. Bernardo O'Higgins,San Fernando,E5,3/7,Sin evidencia estadística,1.97,-5.82
+Libertador Gral. Bernardo O'Higgins,San Vicente,E4,3/7,Sin evidencia estadística,2.48,1.03
+Libertador Gral. Bernardo O'Higgins,Santa Cruz,E4,3/7,Sin evidencia estadística,2.49,0.42
+Maule,Cauquenes,E4,3/7,Sin evidencia estadística,0.76,1.51
+Maule,Chanco,E3,7/7,"Evidencia sólida, oscilación moderada",1.3,16.34
+Maule,Colbún,E4,3/7,Sin evidencia estadística,3.74,10.28
+Maule,Constitución,E4,3/7,Sin evidencia estadística,1.31,1.92
+Maule,Curepto,E3,4/7,Sin evidencia estadística,0.86,9.72
+Maule,Curicó,E5,3/7,Sin evidencia estadística,3.02,-9.12
+Maule,Empedrado,E2,5/7,Evidencia estadística moderada,2.76,21.06
+Maule,Hualañé,E3,3/7,Sin evidencia estadística,1.9,12.77
+Maule,Licantén,E3,6/7,Evidencia estadística relevante,1.45,15.65
+Maule,Linares,E5,3/7,Sin evidencia estadística,1.96,-7.51
+Maule,Longaví,E4,3/7,Sin evidencia estadística,2.84,9.88
+Maule,Maule,E4,3/7,Sin evidencia estadística,9.63,-0.18
+Maule,Molina,E4,3/7,Sin evidencia estadística,2.25,1.28
+Maule,Parral,E4,3/7,Sin evidencia estadística,1.62,0.23
+Maule,Pelarco,E3,5/7,Evidencia estadística moderada,3.87,6.85
+Maule,Pelluhue,E3,5/7,Evidencia estadística moderada,4.91,14.91
+Maule,Pencahue,E3,7/7,Evidencia estadística sólida,2.67,10.5
+Maule,Rauco,E3,3/7,Sin evidencia estadística,2.24,5.76
+Maule,Retiro,E4,3/7,Sin evidencia estadística,3.42,7.23
+Maule,Romeral,E4,3/7,Sin evidencia estadística,2.7,2.94
+Maule,Río Claro,E3,4/7,Sin evidencia estadística,3.37,7.34
+Maule,Sagrada Familia,E4,3/7,Sin evidencia estadística,2.06,7.89
+Maule,San Clemente,E4,3/7,Sin evidencia estadística,2.71,-1.14
+Maule,San Javier,E4,3/7,Sin evidencia estadística,2.62,-2.42
+Maule,San Rafael,E3,4/7,Sin evidencia estadística,4.31,7.02
+Maule,Talca,E6,3/7,Sin evidencia estadística,2.31,-11.47
+Maule,Teno,E4,3/7,Sin evidencia estadística,2.84,1.12
+Maule,Vichuquén,E2,6/7,Evidencia relevante con interrupción externa,4.65,22.94
+Maule,Villa Alegre,E4,4/7,Sin evidencia estadística,2.89,5.39
+Maule,Yerbas Buenas,E4,3/7,Sin evidencia estadística,3.6,4.25
+Ñuble,Bulnes,E4,3/7,Sin evidencia estadística,1.5,3.24
+Ñuble,Chillán,E6,3/7,Sin evidencia estadística,2.16,-10.55
+Ñuble,Chillán Viejo,E4,3/7,Sin evidencia estadística,4.88,-2.79
+Ñuble,Cobquecura,E3,6/7,Evidencia estadística relevante,3.31,21.61
+Ñuble,Coelemu,E4,4/7,Sin evidencia estadística,1.09,7.77
+Ñuble,Coihueco,E4,4/7,Sin evidencia estadística,3.13,4.72
+Ñuble,El Carmen,E3,6/7,Evidencia estadística relevante,1.14,12.39
+Ñuble,Ninhue,E3,6/7,Evidencia relevante con interrupción externa,3.67,21.64
+Ñuble,Pemuco,E3,5/7,Evidencia estadística moderada,1.92,14.46
+Ñuble,Pinto,E3,4/7,Sin evidencia estadística,2.69,6.62
+Ñuble,Portezuelo,E3,7/7,Evidencia estadística sólida,2.78,14.15
+Ñuble,Quillón,E4,4/7,Sin evidencia estadística,3.27,4.86
+Ñuble,Quirihue,E3,3/7,Sin evidencia estadística,0.95,9.25
+Ñuble,Ránquil,E3,5/7,Evidencia estadística moderada,1.59,15.58
+Ñuble,San Carlos,E4,3/7,Sin evidencia estadística,1.42,-3.28
+Ñuble,San Fabián,E3,5/7,Evidencia estadística moderada,3.4,16.07
+Ñuble,San Ignacio,E4,4/7,Sin evidencia estadística,2.19,6.46
+Ñuble,San Nicolás,E3,4/7,Sin evidencia estadística,5.15,9.61
+Ñuble,Trehuaco,E3,6/7,Evidencia relevante con interrupción externa,4.2,22.89
+Ñuble,Yungay,E4,3/7,Sin evidencia estadística,2.19,5.49
+Ñuble,Ñiquén,E3,4/7,Sin evidencia estadística,2.49,8.53
+Biobío,Alto Biobío,E3,5/7,Evidencia estadística moderada,2.82,21.6
+Biobío,Antuco,E2,6/7,Evidencia estadística relevante,2.16,12.38
+Biobío,Arauco,E4,3/7,Sin evidencia estadística,1.84,-1.7
+Biobío,Cabrero,E4,3/7,Sin evidencia estadística,2.78,9.16
+Biobío,Cañete,E4,3/7,Sin evidencia estadística,1.67,-1.07
+Biobío,Chiguayante,E5,3/7,Sin evidencia estadística,2.51,-8.95
+Biobío,Concepción,E6,4/7,Sin evidencia estadística,0.55,-14.2
+Biobío,Contulmo,E3,4/7,Sin evidencia estadística,1.66,12.36
+Biobío,Coronel,E5,3/7,Sin evidencia estadística,2.36,-3.87
+Biobío,Curanilahue,E4,3/7,Sin evidencia estadística,1.22,2.08
+Biobío,Florida,E3,4/7,Sin evidencia estadística,2.01,3.93
+Biobío,Hualpén,E5,4/7,Sin evidencia estadística,0.92,-9.92
+Biobío,Hualqui,E4,3/7,Sin evidencia estadística,2.78,2.39
+Biobío,Laja,E4,2/7,Sin evidencia estadística,0.72,3.54
+Biobío,Lebu,E4,3/7,Sin evidencia estadística,1.1,1.4
+Biobío,Los Álamos,E4,3/7,Sin evidencia estadística,2.57,6.62
+Biobío,Los Ángeles,E6,3/7,Sin evidencia estadística,3.25,-9.98
+Biobío,Lota,E4,4/7,Sin evidencia estadística,1.1,0.68
+Biobío,Mulchén,E4,4/7,Sin evidencia estadística,1.0,2.7
+Biobío,Nacimiento,E4,3/7,Sin evidencia estadística,1.25,2.01
+Biobío,Negrete,E3,4/7,Sin evidencia estadística,2.55,12.2
+Biobío,Penco,E4,4/7,Sin evidencia estadística,1.18,-1.85
+Biobío,Quilaco,E2,7/7,Evidencia estadística sólida,2.03,14.7
+Biobío,Quilleco,E3,5/7,Evidencia estadística moderada,1.37,10.93
+Biobío,San Pedro de la Paz,E5,3/7,Sin evidencia estadística,5.83,-12.24
+Biobío,San Rosendo,E2,5/7,Evidencia estadística moderada,2.55,17.28
+Biobío,Santa Bárbara,E3,3/7,Sin evidencia estadística,1.24,3.13
+Biobío,Santa Juana,E3,4/7,Sin evidencia estadística,2.09,9.06
+Biobío,Talcahuano,E5,2/7,Sin evidencia estadística,0.63,-13.21
+Biobío,Tirúa,E3,4/7,Sin evidencia estadística,1.75,12.33
+Biobío,Tomé,E5,3/7,Sin evidencia estadística,1.12,-1.34
+Biobío,Tucapel,E3,3/7,Sin evidencia estadística,2.4,9.88
+Biobío,Yumbel,E4,3/7,Sin evidencia estadística,1.57,5.61
+La Araucanía,Angol,E4,4/7,Sin evidencia estadística,1.14,-5.75
+La Araucanía,Carahue,E4,5/7,Evidencia estadística moderada,1.03,6.14
+La Araucanía,Cholchol,E3,5/7,Evidencia estadística moderada,4.65,9.26
+La Araucanía,Collipulli,E4,2/7,Sin evidencia estadística,1.0,-0.51
+La Araucanía,Cunco,E4,4/7,Sin evidencia estadística,1.34,2.2
+La Araucanía,Curacautín,E4,4/7,Sin evidencia estadística,0.74,-1.58
+La Araucanía,Curarrehue,E3,5/7,Evidencia estadística moderada,2.58,12.93
+La Araucanía,Ercilla,E3,5/7,Evidencia estadística moderada,1.3,10.58
+La Araucanía,Freire,E4,3/7,Sin evidencia estadística,1.37,-1.81
+La Araucanía,Galvarino,E3,5/7,Evidencia estadística moderada,1.14,6.77
+La Araucanía,Gorbea,E4,4/7,Sin evidencia estadística,0.7,3.31
+La Araucanía,Lautaro,E4,3/7,Sin evidencia estadística,2.71,-5.51
+La Araucanía,Loncoche,E4,3/7,Sin evidencia estadística,1.75,-1.56
+La Araucanía,Lonquimay,E3,4/7,Sin evidencia estadística,1.58,14.44
+La Araucanía,Los Sauces,E3,5/7,Evidencia estadística moderada,1.6,10.57
+La Araucanía,Lumaco,E3,5/7,Evidencia estadística moderada,1.57,10.49
+La Araucanía,Melipeuco,E3,5/7,Evidencia estadística moderada,2.6,14.53
+La Araucanía,Nueva Imperial,E4,3/7,Sin evidencia estadística,1.46,0.4
+La Araucanía,Padre Las Casas,E5,3/7,Sin evidencia estadística,3.6,-9.81
+La Araucanía,Perquenco,E3,6/7,Evidencia estadística relevante,1.97,9.7
+La Araucanía,Pitrufquén,E4,3/7,Sin evidencia estadística,2.54,0.29
+La Araucanía,Pucón,E4,3/7,Sin evidencia estadística,6.31,-0.61
+La Araucanía,Purén,E3,3/7,Sin evidencia estadística,1.15,6.56
+La Araucanía,Renaico,E3,6/7,Evidencia estadística relevante,2.25,7.37
+La Araucanía,Saavedra,E3,5/7,Evidencia estadística moderada,0.95,9.15
+La Araucanía,Temuco,E6,3/7,Sin evidencia estadística,2.18,-14.55
+La Araucanía,Teodoro Schmidt,E3,5/7,Evidencia estadística moderada,1.32,6.39
+La Araucanía,Toltén,E3,5/7,Evidencia estadística moderada,0.94,5.44
+La Araucanía,Traiguén,E4,4/7,Sin evidencia estadística,1.0,1.24
+La Araucanía,Victoria,E4,3/7,Sin evidencia estadística,0.94,-3.93
+La Araucanía,Vilcún,E4,3/7,Sin evidencia estadística,2.92,0.96
+La Araucanía,Villarrica,E5,3/7,Sin evidencia estadística,4.71,-8.01
+Los Ríos,Corral,E3,6/7,Evidencia estadística relevante,1.68,12.15
+Los Ríos,Futrono,E4,4/7,Sin evidencia estadística,2.47,1.4
+Los Ríos,La Unión,E4,5/7,Evidencia estadística moderada,0.78,-3.81
+Los Ríos,Lago Ranco,E3,4/7,Sin evidencia estadística,3.27,2.53
+Los Ríos,Lanco,E4,3/7,Sin evidencia estadística,2.04,1.72
+Los Ríos,Los Lagos,E4,3/7,Sin evidencia estadística,1.65,0.06
+Los Ríos,Mariquina,E4,3/7,Sin evidencia estadística,3.34,4.55
+Los Ríos,Máfil,E3,5/7,Evidencia estadística moderada,2.35,4.86
+Los Ríos,Paillaco,E4,3/7,Sin evidencia estadística,1.37,1.9
+Los Ríos,Panguipulli,E4,3/7,Sin evidencia estadística,2.43,-1.84
+Los Ríos,Río Bueno,E4,2/7,Sin evidencia estadística,0.93,-1.78
+Los Ríos,Valdivia,E5,3/7,Sin evidencia estadística,2.49,-13.02
+Los Lagos,Ancud,E4,2/7,Sin evidencia estadística,1.21,2.01
+Los Lagos,Calbuco,E4,3/7,Sin evidencia estadística,2.13,2.83
+Los Lagos,Castro,E4,3/7,Sin evidencia estadística,2.77,-4.7
+Los Lagos,Chaitén,E2,5/7,Evidencia estadística moderada,2.15,14.25
+Los Lagos,Chonchi,E3,3/7,Sin evidencia estadística,2.93,10.55
+Los Lagos,Cochamó,E2,7/7,Evidencia estadística sólida,2.5,13.79
+Los Lagos,Curaco de Vélez,E2,5/7,Evidencia estadística moderada,2.43,24.23
+Los Lagos,Dalcahue,E3,3/7,Sin evidencia estadística,4.24,9.72
+Los Lagos,Fresia,E3,6/7,Evidencia estadística relevante,1.22,5.06
+Los Lagos,Frutillar,E4,3/7,Sin evidencia estadística,5.74,1.96
+Los Lagos,Futaleufú,E2,3/7,Sin evidencia estadística,2.31,14.92
+Los Lagos,Hualaihué,E3,5/7,Evidencia estadística moderada,2.88,9.78
+Los Lagos,Llanquihue,E4,3/7,Sin evidencia estadística,2.45,1.28
+Los Lagos,Los Muermos,E4,3/7,Sin evidencia estadística,1.81,1.41
+Los Lagos,Maullín,E4,5/7,Evidencia estadística moderada,1.0,6.76
+Los Lagos,Osorno,E5,3/7,Sin evidencia estadística,1.28,-13.95
+Los Lagos,Palena,E2,5/7,Evidencia estadística moderada,2.17,17.33
+Los Lagos,Puerto Montt,E6,3/7,Sin evidencia estadística,4.43,-11.97
+Los Lagos,Puerto Octay,E3,5/7,Evidencia estadística moderada,1.37,1.78
+Los Lagos,Puerto Varas,E4,3/7,Sin evidencia estadística,5.64,-4.93
+Los Lagos,Puqueldón,E2,5/7,Evidencia estadística moderada,1.54,20.75
+Los Lagos,Purranque,E4,4/7,Sin evidencia estadística,0.73,-3.48
+Los Lagos,Puyehue,E3,4/7,Sin evidencia estadística,2.08,5.23
+Los Lagos,Queilén,E3,6/7,Evidencia relevante con interrupción externa,2.86,19.41
+Los Lagos,Quellón,E4,3/7,Sin evidencia estadística,3.24,3.3
+Los Lagos,Quemchi,E3,6/7,Evidencia estadística relevante,1.63,14.37
+Los Lagos,Quinchao,E3,5/7,Evidencia estadística moderada,1.92,14.12
+Los Lagos,Río Negro,E3,4/7,Sin evidencia estadística,1.08,0.98
+Los Lagos,San Juan de la Costa,E3,5/7,Evidencia estadística moderada,2.05,0.2
+Los Lagos,San Pablo,E3,6/7,Evidencia estadística relevante,1.57,1.55
+Aysén,Aysén,E4,3/7,Sin evidencia estadística,1.52,-0.51
+Aysén,Chile Chico,E3,4/7,Sin evidencia estadística,1.31,8.83
+Aysén,Cisnes,E2,4/7,Sin evidencia estadística,2.69,10.94
+Aysén,Cochrane,E2,3/7,Sin evidencia estadística,1.85,8.24
+Aysén,Coyhaique,E5,3/7,Sin evidencia estadística,1.4,-7.86
+Aysén,Guaitecas,E1,6/7,Evidencia relevante con interrupción externa,6.17,27.02
+Aysén,Lago Verde,E1,7/7,Evidencia estadística sólida,9.84,32.5
+Aysén,O'Higgins,E1,7/7,Evidencia estadística sólida,8.56,25.01
+Aysén,Río Ibáñez,E2,5/7,Evidencia estadística moderada,3.35,11.86
+Aysén,Tortel,E1,7/7,Evidencia estadística sólida,10.29,30.6
+Magallanes y Antártica Chilena,Antártica,E1,2/7,Sin evidencia estadística,13.73,-7.43
+Magallanes y Antártica Chilena,Cabo de Hornos,E1,5/7,Evidencia estadística moderada,5.15,4.74
+Magallanes y Antártica Chilena,Laguna Blanca,E1,5/7,Evidencia estadística moderada,7.61,19.99
+Magallanes y Antártica Chilena,Natales,E4,4/7,Sin evidencia estadística,2.43,0.67
+Magallanes y Antártica Chilena,Porvenir,E3,3/7,Sin evidencia estadística,1.64,2.58
+Magallanes y Antártica Chilena,Primavera,E1,6/7,"Evidencia relevante, fallo demográfico específico",9.95,20.08
+Magallanes y Antártica Chilena,Punta Arenas,E5,3/7,Sin evidencia estadística,1.09,-11.59
+Magallanes y Antártica Chilena,Río Verde,E1,6/7,Evidencia relevante con interrupción externa,7.59,26.51
+Magallanes y Antártica Chilena,San Gregorio,E1,4/7,Sin evidencia estadística,14.26,22.74
+Magallanes y Antártica Chilena,Timaukel,E1,6/7,"Evidencia relevante, fallo demográfico específico",20.31,32.1
+Magallanes y Antártica Chilena,Torres del Paine,E1,5/7,Evidencia estadística moderada,10.44,35.64

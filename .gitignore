@@ -1,0 +1,40 @@
+# Lista blanca: en GitHub va solo el resumen, los datos y el código que los genera.
+# Todo lo demás (manuscrito, revisión, bitácora, informes, respaldos) queda fuera.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/requirements.txt
+!/datos/
+
+!/scripts/
+/scripts/*
+!/scripts/01_exportar_padron_comunal.py
+!/scripts/02_analisis_principal.ipynb
+!/scripts/03_clasificacion_y_robustez.py
+!/scripts/09_tablas_por_region.py
+!/scripts/10_graficos_region.py
+
+!/resultados/
+/resultados/*
+!/resultados/tablas/
+/resultados/tablas/rev_*
+/resultados/tablas/paper_verificacion.csv
+!/resultados/tablas_por_region.md
+!/resultados/tablas_por_region.xlsx
+!/resultados/figuras/
+!/resultados/graficos_region_*.md
+!/resultados/graficos_region_*.xlsx
+!/resultados/sin_script/
+/resultados/sin_script/*
+!/resultados/sin_script/tablas/
+!/resultados/sin_script/figuras/
+
+# Sistema, cachés y temporales
+.DS_Store
+~$*
+.~lock*
+*.tmp
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
