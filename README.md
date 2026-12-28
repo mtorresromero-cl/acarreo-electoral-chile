@@ -1,6 +1,6 @@
 # Acarreo electoral en comunas pequeñas de Chile (2012–2025)
 
-Datos, gráficos y código del artículo «Acarreo electoral en comunas pequeñas de Chile (2012–2025). Un indicador exploratorio desde la consistencia temporal del padrón», de Miguel Torres Romero, aceptado para su publicación en *Revista Enfoques*.
+Datos, gráficos y código del artículo «Acarreo electoral en comunas pequeñas de Chile (2012–2025). Un indicador exploratorio desde la consistencia temporal del padrón», de Miguel Torres Romero, publicado en *Revista Enfoques*, 24(45), 1–22 (2026). DOI: [10.60728/a23z6g70](https://doi.org/10.60728/a23z6g70).
 
 ## Resumen
 
@@ -84,7 +84,7 @@ python scripts/10_graficos_region.py --todas
 
 ## Cómo citar
 
-Torres Romero, M. (en prensa). Acarreo electoral en comunas pequeñas de Chile (2012–2025). Un indicador exploratorio desde la consistencia temporal del padrón. *Revista Enfoques*.
+Torres Romero, M. (2026). Acarreo electoral en comunas pequeñas de Chile (2012-2025): un indicador exploratorio desde la consistencia temporal del padrón. *Revista Enfoques*, *24*(45), 1–22. https://doi.org/10.60728/a23z6g70
 
 ## Licencia
 
